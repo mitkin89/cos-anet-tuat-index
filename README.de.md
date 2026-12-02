@@ -50,7 +50,7 @@ Der Index ist ein Arbeitsmittel, keine kritische Edition. Korrekturen gern als I
 
 Bitte die verwendete Version zitieren (siehe `CITATION.cff`), z. B.:
 
-> Itkin, Igor Mendel: Altorientalische Parallelen zur Bibel – Verweisindex zu COS, TUAT, ANET und AOT². Version 1.0.0, 2026. https://github.com/mitkin89/cos-tuat-index
+> Itkin, Igor Mendel: Altorientalische Parallelen zur Bibel – Verweisindex zu COS, TUAT, ANET und AOT². Version 1.0.0, 2026. https://github.com/mitkin89/cos-anet-tuat-index
 
 ## Lizenz
 
