@@ -1,59 +1,230 @@
 {
- "KTU": "Keilalphabetische Texte aus Ugarit (Dietrich/Loretz/Sanmartín)",
- "CTA": "Corpus des tablettes en cunéiformes alphabétiques (Herdner)",
- "RS": "Ras Schamra (Ugarit), Fundnummer",
- "BM": "British Museum, London, Inventarnummer",
- "VAT": "Vorderasiatisches Museum Berlin, Tontafel-Inventarnummer",
- "AO": "Louvre, Antiquités orientales, Inventarnummer",
- "YBC": "Yale Babylonian Collection",
- "NBC": "Nies Babylonian Collection (Yale)",
- "MLC": "Morgan Library Collection (Yale)",
- "CBS": "University Museum Philadelphia, Babylonian Section",
- "IM": "Iraq Museum, Bagdad",
- "CTH": "Catalogue des textes hittites (Laroche)",
- "KUB": "Keilschrifturkunden aus Boghazköi",
- "KBo": "Keilschrifttexte aus Boghazköi",
- "HCCT": "Hittite Cuneiform Tablets from Chicago",
- "EA": "El-Amarna-Briefe (Zählung nach Knudtzon)",
- "AlT": "Alalach-Tafeln (Wiseman)",
- "Emar VI": "Arnaud, Recherches au pays d’Aštata. Emar VI",
- "ARM": "Archives royales de Mari",
- "FM": "Florilegium Marianum (Mari)",
- "A.": "Mari, Inventarnummer",
- "M.": "Mari, Inventarnummer",
- "KAI": "Kanaanäische und aramäische Inschriften (Donner/Röllig)",
- "CIS": "Corpus Inscriptionum Semiticarum",
- "RES": "Répertoire d’épigraphie sémitique",
- "Mur": "Wadi Murabbaʿat (DJD II)",
- "P. Oxy.": "Papyri aus Oxyrhynchos",
- "P. Oxy": "Papyri aus Oxyrhynchos",
- "P. Cair.": "Papyrus im Ägyptischen Museum Kairo",
- "P. Polit.": "Papyri aus dem Politeuma der Juden von Herakleopolis",
- "P. Tebt.": "Tebtynis-Papyri",
- "P. Ent.": "Enteuxeis-Papyri (Guéraud)",
- "P. Lond.": "Greek Papyri in the British Museum",
- "P. Mich.": "Michigan-Papyri",
- "P. Giss.": "Gießener Papyri",
- "P. Brem.": "Bremer Papyri",
- "P. Heid.": "Heidelberger Papyri",
- "P. Oslo": "Papyri Osloenses",
- "P. Gurob": "Papyri aus Gurob",
- "P. Hal.": "Hallenser Papyri",
- "P. Strasb.": "Straßburger Papyri",
- "P. Ryl.": "Rylands-Papyri (Manchester)",
- "P. Flor.": "Papiri Fiorentini",
- "P. Gen.": "Genfer Papyri",
- "P. Chic.": "Chicago-Papyri",
- "P. Hib.": "Hibeh-Papyri",
- "P. Petaus": "Papyri aus dem Archiv des Petaus",
- "P. Hamb.": "Hamburger Papyri",
- "UPZ": "Urkunden der Ptolemäerzeit (Wilcken)",
- "BGU": "Berliner Griechische Urkunden",
- "CPR": "Corpus Papyrorum Raineri (Wien)",
- "PSI": "Papiri della Società Italiana",
- "SB": "Sammelbuch griechischer Urkunden aus Ägypten",
- "Cyl.": "Zylinder",
- "Col.": "Kolumne",
- "Rs.": "Rückseite",
- "Vs.": "Vorderseite"
+ "KTU": {
+  "de": "Keilalphabetische Texte aus Ugarit (Dietrich/Loretz/Sanmartín)",
+  "en": "Keilalphabetische Texte aus Ugarit (Dietrich/Loretz/Sanmartín)"
+ },
+ "CTA": {
+  "de": "Corpus des tablettes en cunéiformes alphabétiques (Herdner)",
+  "en": "Corpus des tablettes en cunéiformes alphabétiques (Herdner)"
+ },
+ "RS": {
+  "de": "Ras Schamra (Ugarit), Fundnummer",
+  "en": "Ras Shamra (Ugarit), excavation number"
+ },
+ "BM": {
+  "de": "British Museum, London, Inventarnummer",
+  "en": "British Museum, London, inventory number"
+ },
+ "VAT": {
+  "de": "Vorderasiatisches Museum Berlin, Tontafel-Inventarnummer",
+  "en": "Vorderasiatisches Museum Berlin, tablet inventory number"
+ },
+ "AO": {
+  "de": "Louvre, Antiquités orientales, Inventarnummer",
+  "en": "Louvre, Antiquités orientales, inventory number"
+ },
+ "YBC": {
+  "de": "Yale Babylonian Collection",
+  "en": "Yale Babylonian Collection"
+ },
+ "NBC": {
+  "de": "Nies Babylonian Collection (Yale)",
+  "en": "Nies Babylonian Collection (Yale)"
+ },
+ "MLC": {
+  "de": "Morgan Library Collection (Yale)",
+  "en": "Morgan Library Collection (Yale)"
+ },
+ "CBS": {
+  "de": "University Museum Philadelphia, Babylonian Section",
+  "en": "University Museum Philadelphia, Babylonian Section"
+ },
+ "IM": {
+  "de": "Iraq Museum, Bagdad",
+  "en": "Iraq Museum, Baghdad"
+ },
+ "CTH": {
+  "de": "Catalogue des textes hittites (Laroche)",
+  "en": "Catalogue des textes hittites (Laroche)"
+ },
+ "KUB": {
+  "de": "Keilschrifturkunden aus Boghazköi",
+  "en": "Keilschrifturkunden aus Boghazköi"
+ },
+ "KBo": {
+  "de": "Keilschrifttexte aus Boghazköi",
+  "en": "Keilschrifttexte aus Boghazköi"
+ },
+ "HCCT": {
+  "de": "Hittite Cuneiform Tablets from Chicago",
+  "en": "Hittite Cuneiform Tablets from Chicago"
+ },
+ "EA": {
+  "de": "El-Amarna-Briefe (Zählung nach Knudtzon)",
+  "en": "El-Amarna letters (numbering after Knudtzon)"
+ },
+ "AlT": {
+  "de": "Alalach-Tafeln (Wiseman)",
+  "en": "Alalakh tablets (Wiseman)"
+ },
+ "Emar VI": {
+  "de": "Arnaud, Recherches au pays d’Aštata. Emar VI",
+  "en": "Arnaud, Recherches au pays d’Aštata. Emar VI"
+ },
+ "ARM": {
+  "de": "Archives royales de Mari",
+  "en": "Archives royales de Mari"
+ },
+ "FM": {
+  "de": "Florilegium Marianum (Mari)",
+  "en": "Florilegium Marianum (Mari)"
+ },
+ "A.": {
+  "de": "Mari, Inventarnummer",
+  "en": "Mari, inventory number"
+ },
+ "M.": {
+  "de": "Mari, Inventarnummer",
+  "en": "Mari, inventory number"
+ },
+ "KAI": {
+  "de": "Kanaanäische und aramäische Inschriften (Donner/Röllig)",
+  "en": "Kanaanäische und aramäische Inschriften (Donner/Röllig)"
+ },
+ "CIS": {
+  "de": "Corpus Inscriptionum Semiticarum",
+  "en": "Corpus Inscriptionum Semiticarum"
+ },
+ "RES": {
+  "de": "Répertoire d’épigraphie sémitique",
+  "en": "Répertoire d’épigraphie sémitique"
+ },
+ "Mur": {
+  "de": "Wadi Murabbaʿat (DJD II)",
+  "en": "Wadi Murabbaʿat (DJD II)"
+ },
+ "P. Oxy.": {
+  "de": "Papyri aus Oxyrhynchos",
+  "en": "Oxyrhynchus papyri"
+ },
+ "P. Oxy": {
+  "de": "Papyri aus Oxyrhynchos",
+  "en": "Oxyrhynchus papyri"
+ },
+ "P. Cair.": {
+  "de": "Papyrus im Ägyptischen Museum Kairo",
+  "en": "Papyrus in the Egyptian Museum, Cairo"
+ },
+ "P. Polit.": {
+  "de": "Papyri aus dem Politeuma der Juden von Herakleopolis",
+  "en": "Papyri from the politeuma of the Jews of Herakleopolis"
+ },
+ "P. Tebt.": {
+  "de": "Tebtynis-Papyri",
+  "en": "Tebtunis papyri"
+ },
+ "P. Ent.": {
+  "de": "Enteuxeis-Papyri (Guéraud)",
+  "en": "Enteuxeis papyri (Guéraud)"
+ },
+ "P. Lond.": {
+  "de": "Greek Papyri in the British Museum",
+  "en": "Greek Papyri in the British Museum"
+ },
+ "P. Mich.": {
+  "de": "Michigan-Papyri",
+  "en": "Michigan papyri"
+ },
+ "P. Giss.": {
+  "de": "Gießener Papyri",
+  "en": "Giessen papyri"
+ },
+ "P. Brem.": {
+  "de": "Bremer Papyri",
+  "en": "Bremen papyri"
+ },
+ "P. Heid.": {
+  "de": "Heidelberger Papyri",
+  "en": "Heidelberg papyri"
+ },
+ "P. Oslo": {
+  "de": "Papyri Osloenses",
+  "en": "Papyri Osloenses"
+ },
+ "P. Gurob": {
+  "de": "Papyri aus Gurob",
+  "en": "Gurob papyri"
+ },
+ "P. Hal.": {
+  "de": "Hallenser Papyri",
+  "en": "Halle papyri"
+ },
+ "P. Strasb.": {
+  "de": "Straßburger Papyri",
+  "en": "Strasbourg papyri"
+ },
+ "P. Ryl.": {
+  "de": "Rylands-Papyri (Manchester)",
+  "en": "Rylands papyri (Manchester)"
+ },
+ "P. Flor.": {
+  "de": "Papiri Fiorentini",
+  "en": "Papiri Fiorentini"
+ },
+ "P. Gen.": {
+  "de": "Genfer Papyri",
+  "en": "Geneva papyri"
+ },
+ "P. Chic.": {
+  "de": "Chicago-Papyri",
+  "en": "Chicago papyri"
+ },
+ "P. Hib.": {
+  "de": "Hibeh-Papyri",
+  "en": "Hibeh papyri"
+ },
+ "P. Petaus": {
+  "de": "Papyri aus dem Archiv des Petaus",
+  "en": "Papyri from the archive of Petaus"
+ },
+ "P. Hamb.": {
+  "de": "Hamburger Papyri",
+  "en": "Hamburg papyri"
+ },
+ "UPZ": {
+  "de": "Urkunden der Ptolemäerzeit (Wilcken)",
+  "en": "Urkunden der Ptolemäerzeit (Wilcken)"
+ },
+ "BGU": {
+  "de": "Berliner Griechische Urkunden",
+  "en": "Berliner Griechische Urkunden"
+ },
+ "CPR": {
+  "de": "Corpus Papyrorum Raineri (Wien)",
+  "en": "Corpus Papyrorum Raineri (Vienna)"
+ },
+ "PSI": {
+  "de": "Papiri della Società Italiana",
+  "en": "Papiri della Società Italiana"
+ },
+ "SB": {
+  "de": "Sammelbuch griechischer Urkunden aus Ägypten",
+  "en": "Sammelbuch griechischer Urkunden aus Ägypten"
+ },
+ "Cyl.": {
+  "de": "Zylinder",
+  "en": "Cylinder"
+ },
+ "Col.": {
+  "de": "Kolumne",
+  "en": "Column"
+ },
+ "Rs.": {
+  "de": "Rückseite",
+  "en": "Reverse"
+ },
+ "Vs.": {
+  "de": "Vorderseite",
+  "en": "Obverse"
+ }
 }

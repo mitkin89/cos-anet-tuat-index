@@ -14,17 +14,17 @@ Dieses Repository ist ein Verweisindex. Zu jedem Vers der hebräischen Bibel nen
 
 **Der Index enthält keine Übersetzungen.** COS, ANET und TUAT sind urheberrechtlich geschützt; hier steht nur, wo ein Text und ein Verweis zu finden sind, die Titel der Texte und eigene Stichwörter (je 3–10 Wörter), die die Parallele beschreiben. Zum Lesen braucht man den gedruckten Band (oder AOT² und die hier verlinkten freien Editionen).
 
-Der Index entstand für die freie Desktop-Bibliothek [Safran](https://github.com/mitkin89/Safran); dort erscheint er neben dem Bibeltext (Reiter „ANET“).
+Der Index entstand für die freie Desktop-Bibliothek [Safran](https://github.com/mitkin89/Safran); dort erscheint er neben dem Bibeltext (Reiter „ANET“), auf Deutsch oder Englisch. Der TUAT-Katalog behält die deutschen Titel der Bände.
 
 ## Inhalt
 
 | Pfad | Inhalt |
 | --- | --- |
-| `data/cos-bible-references.json` / `.csv` | eine Zeile je Randverweis: `book`, `chapter`, `verse_from`, `verse_to`, `cos`, `page`, `margin`, `column`, `passage`, `keyword`, `kind` |
+| `data/cos-bible-references.json` / `.csv` | eine Zeile je Randverweis: `book`, `chapter`, `verse_from`, `verse_to`, `cos`, `page`, `margin`, `column` / `column_en`, `passage`, `keyword` / `keyword_en`, `kind` / `kind_en` |
 | `data/cos-texts.json` / `.csv` | die COS-Texte: `cos`, `title`, `language`, `genre`, `volume`, `anet_pages`, `anet_title`, `tuat` (IDs in `tuat-texts`), `aot2` (Seiten) |
 | `data/tuat-texts.json` / `.csv` | der TUAT-Katalog: `id`, `series` (z. B. `TUAT III/4`, `TUAT.NF 7`), `page`, `title`, `translator`, `section`, `heading`, `editions`, `cos`, `cos_excerpt`, `links` |
-| `data/tuat-bible-references.json` / `.csv` | Bibelstellen, die TUAT in Einleitungen oder Anmerkungen nennt: `book`, `chapter`, `verse_from`, `verse_to`, `tuat`, `page`, `note` |
-| `abbreviations.json` | Siglen von Editionen und Sammlungen (KTU, RS, EA, CTH, BM, P. Oxy. …) mit Erklärung |
+| `data/tuat-bible-references.json` / `.csv` | Bibelstellen, die TUAT in Einleitungen oder Anmerkungen nennt: `book`, `chapter`, `verse_from`, `verse_to`, `tuat`, `page`, `note` / `note_en` |
+| `abbreviations.json` | Siglen von Editionen und Sammlungen (KTU, RS, EA, CTH, BM, P. Oxy. …) mit Erklärung auf Deutsch (`de`) und Englisch (`en`) |
 | `scripts/sync_safran.py` | exportiert die Daten aus Safran (`app/anet-data.js`, `app/tuat-data.js`) |
 
 ### Felder
@@ -32,15 +32,15 @@ Der Index entstand für die freie Desktop-Bibliothek [Safran](https://github.com
 - **Buchnamen** wie bei [Sefaria](https://www.sefaria.org) (`Genesis`, `I Kings`, `Song of Songs` …).
 - **Verse:** `verse_from` = 0 heißt ganzes Kapitel; `verse_to` = 999 heißt bis zum Kapitelende.
 - **`cos`** ist die COS-Textnummer (z. B. `1.93`, `2.155`); `page` die COS-Seite mit dem Randverweis.
-- **`margin`** ist der Randbuchstabe auf dieser Seite; **`column`** sagt, ob er am linken oder rechten Rand steht oder in der Einleitung (`Einleitung`).
+- **`margin`** ist der Randbuchstabe auf dieser Seite; **`column`** sagt, ob er am linken oder rechten Rand steht oder in der Einleitung (`links`, `rechts`, `Einleitung`; in `column_en`: `left`, `right`, `introduction`).
 - **`passage`** ist die Stelle, die COS angibt: Abschnitt oder Zeile der COS-Übersetzung (`(4)`) oder Stelle im Original (`Cyl. A i.15-21`, `KTU 1.19`). Leer, wenn COS keine nennt.
-- **`keyword`** und **`kind`** (`Motiv`, `Wort`, `Person`, `Ort`, `Divination`, `Recht` …) sind die eigene Beschreibung der Parallele in diesem Index.
+- **`keyword`** und **`kind`** (`Motiv`, `Wort`, `Person`, `Ort`, `Divination`, `Recht` …) sind die eigene Beschreibung der Parallele in diesem Index; **`keyword_en`** und **`kind_en`** dasselbe auf Englisch. Felder mit `_en` sind die englische Fassung des deutschen Feldes davor.
 - **`cos_excerpt`** in `tuat-texts`: COS-Texte, von denen TUAT nur einen Teil bietet.
 
 ## Vorgehen
 
 - Die Randverweise von COS I–IV wurden aus Scans der Bände gelesen (mit Claude, Anthropic, 2026) und mit dem Registerband abgeglichen. Aufgenommen sind nur die Verweise am Rand; Verse, die nur in Fußnoten oder im Register stehen, fehlen.
-- Die Stichwörter wurden für diesen Index geschrieben.
+- Die Stichwörter wurden für diesen Index auf Deutsch geschrieben und ins Englische übersetzt.
 - Der TUAT-Katalog stammt aus den Inhaltsverzeichnissen und Textüberschriften der Bände; die Zuordnung COS–TUAT erfolgte über Text-, Editions- und Museumsnummern und wurde in unsicheren Fällen von Hand geprüft.
 - Die ANET-Seiten stammen aus einer COS–ANET-Konkordanz.
 

@@ -14,17 +14,17 @@ This repository is a reference index. For each verse of the Hebrew Bible it list
 
 **The index contains no translations.** COS, ANET and TUAT are protected by copyright; this repository only records where a text and a reference are found, the titles of the texts, and keywords of its own (3–10 words each) describing the parallel. To read a text you need the printed volume (or AOT² and the free editions linked here).
 
-The index was prepared for the free desktop library [Safran](https://github.com/mitkin89/Safran), where it is shown next to the Bible text (tab “ANET”).
+The index was prepared for the free desktop library [Safran](https://github.com/mitkin89/Safran), where it is shown next to the Bible text (tab “ANET”), in German or English. The TUAT catalogue keeps the German titles of the volumes.
 
 ## Contents
 
 | Path | Content |
 | --- | --- |
-| `data/cos-bible-references.json` / `.csv` | one row per margin reference: `book`, `chapter`, `verse_from`, `verse_to`, `cos`, `page`, `margin`, `column`, `passage`, `keyword`, `kind` |
+| `data/cos-bible-references.json` / `.csv` | one row per margin reference: `book`, `chapter`, `verse_from`, `verse_to`, `cos`, `page`, `margin`, `column` / `column_en`, `passage`, `keyword` / `keyword_en`, `kind` / `kind_en` |
 | `data/cos-texts.json` / `.csv` | the COS texts: `cos`, `title`, `language`, `genre`, `volume`, `anet_pages`, `anet_title`, `tuat` (ids in `tuat-texts`), `aot2` (pages) |
 | `data/tuat-texts.json` / `.csv` | the TUAT catalogue: `id`, `series` (e.g. `TUAT III/4`, `TUAT.NF 7`), `page`, `title`, `translator`, `section`, `heading`, `editions`, `cos`, `cos_excerpt`, `links` |
-| `data/tuat-bible-references.json` / `.csv` | Bible passages named by TUAT in introductions or notes: `book`, `chapter`, `verse_from`, `verse_to`, `tuat`, `page`, `note` |
-| `abbreviations.json` | sigla of editions and collections (KTU, RS, EA, CTH, BM, P. Oxy. …) with their meaning |
+| `data/tuat-bible-references.json` / `.csv` | Bible passages named by TUAT in introductions or notes: `book`, `chapter`, `verse_from`, `verse_to`, `tuat`, `page`, `note` / `note_en` |
+| `abbreviations.json` | sigla of editions and collections (KTU, RS, EA, CTH, BM, P. Oxy. …) with their meaning in German (`de`) and English (`en`) |
 | `scripts/sync_safran.py` | exports the data from Safran (`app/anet-data.js`, `app/tuat-data.js`) |
 
 ### Fields
@@ -32,15 +32,15 @@ The index was prepared for the free desktop library [Safran](https://github.com/
 - **Book names** follow [Sefaria](https://www.sefaria.org) (`Genesis`, `I Kings`, `Song of Songs` …).
 - **Verses:** `verse_from` = 0 means the whole chapter; `verse_to` = 999 means to the end of the chapter.
 - **`cos`** is the COS text number (e.g. `1.93`, `2.155`); `page` is the page in COS with the margin reference.
-- **`margin`** is the margin letter on that page; **`column`** says whether it stands in the left or right margin, or in the introduction (`Einleitung`).
+- **`margin`** is the margin letter on that page; **`column`** says whether it stands in the left or right margin, or in the introduction (`links`, `rechts`, `Einleitung`; in `column_en`: `left`, `right`, `introduction`).
 - **`passage`** is the place in the text that COS marks: a section or line of the COS translation (`(4)`), or a place in the original (`Cyl. A i.15-21`, `KTU 1.19`). Empty if COS gives none.
-- **`keyword`** (German) and **`kind`** (`Motiv`, `Wort`, `Person`, `Ort`, `Divination`, `Recht` …) are this index's own description of the parallel.
+- **`keyword`** and **`kind`** (`Motiv`, `Wort`, `Person`, `Ort`, `Divination`, `Recht` …) are this index's own description of the parallel, in German; **`keyword_en`** and **`kind_en`** give the same in English (`Motif`, `Word`, `Person`, `Place`, `Divination`, `Law` …). Fields ending in `_en` are English versions of the German field before them.
 - **`cos_excerpt`** in `tuat-texts`: COS texts of which TUAT gives only part.
 
 ## Method
 
 - The margin references of COS I–IV were read from scans of the volumes (with Claude, Anthropic, 2026) and checked against the index volume. Only references printed in the margin are included; verses that appear only in footnotes or in the register are left out.
-- The keywords were written for this index.
+- The keywords were written for this index in German and translated into English.
 - The TUAT catalogue was taken from the tables of contents and the text headings of the volumes; the links from COS to TUAT were made by text, edition and museum numbers and checked by hand where uncertain.
 - The ANET pages come from a COS–ANET concordance.
 

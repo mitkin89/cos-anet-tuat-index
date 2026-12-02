@@ -17,6 +17,8 @@ def load(name, var):
 
 A = load('anet-data.js', 'ANET_DATA')
 T = load('tuat-data.js', 'TUAT_DATA')
+E = load('anet-en.js', 'ANET_EN')  # English keywords, kinds and sigla
+COL_EN = {'links': 'left', 'rechts': 'right', 'Einleitung': 'introduction', 'L/R': 'left/right'}
 
 def split_key(k):
     i = k.rfind(' ')
@@ -50,9 +52,10 @@ for key, arr in A['refs'].items():
     book, chap = split_key(key)
     for e in arr:
         refs.append({'book': book, 'chapter': chap, 'verse_from': e[0], 'verse_to': e[1], 'cos': e[2], 'page': e[3],
-                     'margin': e[4], 'column': e[5], 'passage': '' if e[6] == 'keine' else e[6], 'keyword': e[7], 'kind': e[8]})
+                     'margin': e[4], 'column': e[5], 'column_en': COL_EN.get(e[5], e[5]), 'passage': '' if e[6] == 'keine' else e[6],
+                     'keyword': e[7], 'keyword_en': E['kw'].get(e[7], e[7]), 'kind': e[8], 'kind_en': E['kind'].get(e[8], e[8])})
 refs.sort(key=lambda r: (list(A['refs']).index(f"{r['book']} {r['chapter']}"), r['verse_from'], r['verse_to'], cos_key(r['cos'])))
-write('cos-bible-references', refs, ['book', 'chapter', 'verse_from', 'verse_to', 'cos', 'page', 'margin', 'column', 'passage', 'keyword', 'kind'])
+write('cos-bible-references', refs, ['book', 'chapter', 'verse_from', 'verse_to', 'cos', 'page', 'margin', 'column', 'column_en', 'passage', 'keyword', 'keyword_en', 'kind', 'kind_en'])
 
 # 3. TUAT catalogue
 tuat = [{'id': i, 'series': t[0], 'page': t[1], 'title': t[2], 'translator': t[3], 'section': t[4], 'heading': bool(t[5]),
@@ -66,7 +69,16 @@ trefs = []
 for key, arr in T['r'].items():
     book, chap = split_key(key)
     for e in arr:
-        trefs.append({'book': book, 'chapter': chap, 'verse_from': e[0], 'verse_to': e[1], 'tuat': e[2], 'page': e[3], 'note': e[4]})
-write('tuat-bible-references', trefs, ['book', 'chapter', 'verse_from', 'verse_to', 'tuat', 'page', 'note'])
+        trefs.append({'book': book, 'chapter': chap, 'verse_from': e[0], 'verse_to': e[1], 'tuat': e[2], 'page': e[3], 'note': e[4],
+                      'note_en': e[4].replace('Anm.', 'note')})
+write('tuat-bible-references', trefs, ['book', 'chapter', 'verse_from', 'verse_to', 'tuat', 'page', 'note', 'note_en'])
+
+# 5. Sigla (German and English explanation) from library-anet.js
+src = open(os.path.join(app, 'library-anet.js'), encoding='utf-8').read()
+body = re.search(r'const SIGLA = \{(.*?)\n  \};', src, re.S).group(1)
+de = {m.group(1) or m.group(2): m.group(3) for m in re.finditer(r"(?:'([^']+)'|([A-Za-z.]+)):\s*'([^']*)'", body)}
+with open(os.path.join(root, 'abbreviations.json'), 'w', encoding='utf-8') as f:
+    json.dump({k: {'de': v, 'en': E['sig'].get(k, v)} for k, v in de.items()}, f, ensure_ascii=False, indent=1)
+    f.write('\n')
 
 print(len(cos_texts), 'COS texts,', len(refs), 'COS references,', len(tuat), 'TUAT entries,', len(trefs), 'TUAT references')
