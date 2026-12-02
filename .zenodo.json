@@ -1,0 +1,13 @@
+{
+  "title": "Ancient Near Eastern parallels to the Bible – reference index to COS, TUAT, ANET and AOT²",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "upload_type": "dataset",
+  "description": "Reference index from verses of the Hebrew Bible to ancient Near Eastern texts: 5,664 margin references from The Context of Scripture (COS I–IV) to 445 texts, each with COS page, margin letter, passage, a short keyword and the kind of relation; ANET pages for 114 texts; a catalogue of Texte aus der Umwelt des Alten Testaments (TUAT, TUAT.NF; 3,161 entries) with the German translation of 205 COS texts and 736 Bible passages named by TUAT; AOT² pages and links to free online editions (hethiter.net, ETCSL, ORACC, CDLI, papyri.info). Contains no translations. JSON and CSV. Prepared for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{"name": "Itkin, Igor Mendel"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Hebrew Bible", "Old Testament", "ancient Near East", "Context of Scripture", "TUAT", "ANET", "parallels", "reference index"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

@@ -1,0 +1,6626 @@
+[
+ {
+  "book": "Genesis",
+  "chapter": 1,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T2769",
+  "page": 52,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 4,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0169",
+  "page": 412,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 4,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0833",
+  "page": 189,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 4,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0763",
+  "page": 1190,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 7,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 8,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1119,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 8,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T2732",
+  "page": 256,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0763",
+  "page": 1146,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0229",
+  "page": 668,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0529",
+  "page": 624,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0021",
+  "page": 182,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0127",
+  "page": 361,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0138",
+  "page": 370,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T0100",
+  "page": 282,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T0224",
+  "page": 656,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0100",
+  "page": 281,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0227",
+  "page": 664,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 10,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0392",
+  "page": 440,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 11,
+  "verse_from": 1,
+  "verse_to": 9,
+  "tuat": "T2766",
+  "page": 5,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 14,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 14,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 16,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0944",
+  "page": 76,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 16,
+  "verse_from": 6,
+  "verse_to": 999,
+  "tuat": "T0764",
+  "page": 1200,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 16,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 18,
+  "verse_from": 1,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1268,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 18,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T2254",
+  "page": 14,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 20,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0098",
+  "page": 280,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 20,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 21,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 23,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0766",
+  "page": 1287,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 23,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 24,
+  "verse_from": 60,
+  "verse_to": 60,
+  "tuat": "T0765",
+  "page": 1234,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 25,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0227",
+  "page": 664,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 25,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0229",
+  "page": 667,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 25,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0229",
+  "page": 667,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 27,
+  "verse_from": 2,
+  "verse_to": 4,
+  "tuat": "T0766",
+  "page": 1270,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 27,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0393",
+  "page": 443,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 27,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0763",
+  "page": 1136,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 27,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 28,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0765",
+  "page": 1234,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 28,
+  "verse_from": 17,
+  "verse_to": 999,
+  "tuat": "T0021",
+  "page": 181,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 29,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T1027",
+  "page": 149,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 30,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0944",
+  "page": 76,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 30,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0766",
+  "page": 1270,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 31,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0922",
+  "page": 58,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 31,
+  "verse_from": 14,
+  "verse_to": 16,
+  "tuat": "T1032",
+  "page": 154,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 31,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0763",
+  "page": 1105,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 31,
+  "verse_from": 47,
+  "verse_to": 47,
+  "tuat": "T0089",
+  "page": 269,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 31,
+  "verse_from": 47,
+  "verse_to": 47,
+  "tuat": "T0531",
+  "page": 626,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 33,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T2833",
+  "page": 459,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 35,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T1218",
+  "page": 267,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 36,
+  "verse_from": 40,
+  "verse_to": 40,
+  "tuat": "T0097",
+  "page": 279,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 37,
+  "verse_from": 35,
+  "verse_to": 35,
+  "tuat": "T0766",
+  "page": 1287,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 38,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm. 171"
+ },
+ {
+  "book": "Genesis",
+  "chapter": 38,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 38,
+  "verse_from": 8,
+  "verse_to": 30,
+  "tuat": "T0989",
+  "page": 114,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 39,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0686",
+  "page": 332,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T1044",
+  "page": 212,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T1044",
+  "page": 211,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 1,
+  "verse_to": 36,
+  "tuat": "T2806",
+  "page": 287,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T2820",
+  "page": 361,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 42,
+  "verse_to": 42,
+  "tuat": "T2820",
+  "page": 359,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 42,
+  "verse_to": 42,
+  "tuat": "T2820",
+  "page": 370,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 41,
+  "verse_from": 43,
+  "verse_to": 43,
+  "tuat": "T0222",
+  "page": 641,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 45,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T2820",
+  "page": 366,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 46,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0524",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 49,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0526",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 49,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0766",
+  "page": 1290,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 50,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0766",
+  "page": 1287,
+  "note": ""
+ },
+ {
+  "book": "Genesis",
+  "chapter": 50,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T2820",
+  "page": 364,
+  "note": "Anm."
+ },
+ {
+  "book": "Genesis",
+  "chapter": 50,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0766",
+  "page": 1270,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 3,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0763",
+  "page": 1122,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 3,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0763",
+  "page": 1191,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 7,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T2820",
+  "page": 385,
+  "note": "Anm."
+ },
+ {
+  "book": "Exodus",
+  "chapter": 12,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T1083",
+  "page": 307,
+  "note": "Anm. 70"
+ },
+ {
+  "book": "Exodus",
+  "chapter": 12,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0532",
+  "page": 627,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 12,
+  "verse_from": 14,
+  "verse_to": 20,
+  "tuat": "T0080",
+  "page": 253,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 13,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0089",
+  "page": 269,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 14,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0138",
+  "page": 370,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 14,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0161",
+  "page": 399,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 15,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0763",
+  "page": 1142,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 15,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0763",
+  "page": 1166,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 15,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0765",
+  "page": 1217,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 19,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T1920",
+  "page": 411,
+  "note": "Anm."
+ },
+ {
+  "book": "Exodus",
+  "chapter": 19,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0828",
+  "page": 183,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 20,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0095",
+  "page": 276,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 21,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 21,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 22,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T1101",
+  "page": 325,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 22,
+  "verse_from": 25,
+  "verse_to": 26,
+  "tuat": "T0078",
+  "page": 250,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 23,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0076",
+  "page": 247,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 23,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0076",
+  "page": 247,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 24,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T1920",
+  "page": 411,
+  "note": "Anm."
+ },
+ {
+  "book": "Exodus",
+  "chapter": 29,
+  "verse_from": 45,
+  "verse_to": 45,
+  "tuat": "T0396",
+  "page": 447,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 32,
+  "verse_from": 32,
+  "verse_to": 33,
+  "tuat": "T0465",
+  "page": 564,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 34,
+  "verse_from": 6,
+  "verse_to": 7,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 34,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1110,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 34,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0222",
+  "page": 643,
+  "note": ""
+ },
+ {
+  "book": "Exodus",
+  "chapter": 34,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T0087",
+  "page": 265,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 2,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0087",
+  "page": 266,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 2,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0465",
+  "page": 564,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 3,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0398",
+  "page": 449,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 7,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0087",
+  "page": 266,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 7,
+  "verse_from": 34,
+  "verse_to": 34,
+  "tuat": "T0396",
+  "page": 447,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 8,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0305",
+  "page": 172,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 9,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0397",
+  "page": 448,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 10,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 16,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0284",
+  "page": 101,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 18,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0517",
+  "page": 607,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 19,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 19,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0763",
+  "page": 1183,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 19,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 20,
+  "verse_from": 2,
+  "verse_to": 5,
+  "tuat": "T0517",
+  "page": 607,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 21,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0763",
+  "page": 1186,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 21,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0763",
+  "page": 1183,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 21,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 21,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 21,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 25,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0764",
+  "page": 1199,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 25,
+  "verse_from": 35,
+  "verse_to": 36,
+  "tuat": "T1101",
+  "page": 325,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 25,
+  "verse_from": 49,
+  "verse_to": 49,
+  "tuat": "T1116",
+  "page": 340,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 26,
+  "verse_from": 3,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1105,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 26,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0019",
+  "page": 173,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 26,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T1229",
+  "page": 313,
+  "note": "Anm."
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 27,
+  "verse_from": 3,
+  "verse_to": 4,
+  "tuat": "T0051",
+  "page": 213,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 27,
+  "verse_from": 30,
+  "verse_to": 30,
+  "tuat": "T0392",
+  "page": 440,
+  "note": ""
+ },
+ {
+  "book": "Leviticus",
+  "chapter": 27,
+  "verse_from": 32,
+  "verse_to": 32,
+  "tuat": "T0392",
+  "page": 441,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 5,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0392",
+  "page": 440,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 5,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0465",
+  "page": 564,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0305",
+  "page": 172,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T2467",
+  "page": 306,
+  "note": "Anm."
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0463",
+  "page": 563,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0634",
+  "page": 929,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 26,
+  "tuat": "T0634",
+  "page": 929,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0833",
+  "page": 190,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 26,
+  "tuat": "T2472",
+  "page": 313,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T2472",
+  "page": 313,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 6,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T2475",
+  "page": 317,
+  "note": "Anm."
+ },
+ {
+  "book": "Numbers",
+  "chapter": 18,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T1909",
+  "page": 401,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 19,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0100",
+  "page": 281,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 20,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 20,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 22,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T2834",
+  "page": 464,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 22,
+  "verse_from": 41,
+  "verse_to": 41,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 23,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T2834",
+  "page": 464,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 24,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T2834",
+  "page": 464,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 32,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0224",
+  "page": 657,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 32,
+  "verse_from": 34,
+  "verse_to": 34,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 32,
+  "verse_from": 37,
+  "verse_to": 37,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 32,
+  "verse_from": 38,
+  "verse_to": 38,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 32,
+  "verse_from": 42,
+  "verse_to": 42,
+  "tuat": "T0532",
+  "page": 631,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 33,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Numbers",
+  "chapter": 33,
+  "verse_from": 20,
+  "verse_to": 21,
+  "tuat": "T1218",
+  "page": 271,
+  "note": "Anm. 177"
+ },
+ {
+  "book": "Numbers",
+  "chapter": 34,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T1218",
+  "page": 269,
+  "note": "Anm. 150"
+ },
+ {
+  "book": "Numbers",
+  "chapter": 35,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0396",
+  "page": 447,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 1,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T1218",
+  "page": 271,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 2,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0665",
+  "page": 105,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 4,
+  "verse_from": 43,
+  "verse_to": 43,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 5,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0095",
+  "page": 276,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 5,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T1920",
+  "page": 411,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 6,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0634",
+  "page": 929,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 6,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 6,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T0454",
+  "page": 555,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 7,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T2472",
+  "page": 313,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 9,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0465",
+  "page": 564,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 11,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 14,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0763",
+  "page": 1183,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 14,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 14,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 19,
+  "verse_from": 16,
+  "verse_to": 19,
+  "tuat": "T0829",
+  "page": 184,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 20,
+  "verse_from": 1,
+  "verse_to": 9,
+  "tuat": "T2800",
+  "page": 245,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 22,
+  "verse_from": 23,
+  "verse_to": 24,
+  "tuat": "T0686",
+  "page": 329,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 23,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T2834",
+  "page": 464,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 23,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T1063",
+  "page": 255,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 23,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T1101",
+  "page": 325,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 24,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T1074",
+  "page": 270,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 24,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0765",
+  "page": 1223,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 24,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0095",
+  "page": 276,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 24,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0078",
+  "page": 250,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 25,
+  "verse_from": 5,
+  "verse_to": 10,
+  "tuat": "T0989",
+  "page": 114,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 26,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0766",
+  "page": 1302,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 28,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0766",
+  "page": 1300,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 28,
+  "verse_from": 38,
+  "verse_to": 999,
+  "tuat": "T0076",
+  "page": 247,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 28,
+  "verse_from": 53,
+  "verse_to": 53,
+  "tuat": "T0686",
+  "page": 329,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 29,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T1002",
+  "page": 126,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0763",
+  "page": 1136,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T2835",
+  "page": 474,
+  "note": "Anm."
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 8,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1142,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0763",
+  "page": 1146,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 23,
+  "verse_to": 24,
+  "tuat": "T0513",
+  "page": 600,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 39,
+  "verse_to": 39,
+  "tuat": "T0766",
+  "page": 1294,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 32,
+  "verse_from": 41,
+  "verse_to": 42,
+  "tuat": "T0763",
+  "page": 1137,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 33,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 33,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 33,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T0223",
+  "page": 649,
+  "note": ""
+ },
+ {
+  "book": "Deuteronomy",
+  "chapter": 34,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 6,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0765",
+  "page": 1224,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 9,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T1002",
+  "page": 126,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 9,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T1002",
+  "page": 126,
+  "note": "Anm. 74"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 9,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T1002",
+  "page": 126,
+  "note": "Anm. 74"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 11,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 13,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 13,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 13,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T2833",
+  "page": 459,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0828",
+  "page": 183,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T1218",
+  "page": 267,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 32,
+  "verse_to": 32,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 33,
+  "verse_to": 33,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 43,
+  "verse_to": 43,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm. 142"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 59,
+  "verse_to": 59,
+  "tuat": "T1841",
+  "page": 283,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 59,
+  "verse_to": 59,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm. 162"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 60,
+  "verse_to": 60,
+  "tuat": "T0190",
+  "page": 515,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 15,
+  "verse_from": 60,
+  "verse_to": 60,
+  "tuat": "T1218",
+  "page": 264,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 16,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T1218",
+  "page": 266,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 17,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T1218",
+  "page": 264,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 18,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T1218",
+  "page": 267,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T1218",
+  "page": 267,
+  "note": "Anm. 129"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T1214",
+  "page": 214,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm. 138"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T1218",
+  "page": 265,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T1218",
+  "page": 264,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0142",
+  "page": 377,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T1218",
+  "page": 266,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 38,
+  "verse_to": 38,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 38,
+  "verse_to": 38,
+  "tuat": "T1188",
+  "page": 149,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 38,
+  "verse_to": 38,
+  "tuat": "T1189",
+  "page": 151,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 19,
+  "verse_from": 45,
+  "verse_to": 45,
+  "tuat": "T0155",
+  "page": 389,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 20,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Joshua",
+  "chapter": 21,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T1218",
+  "page": 265,
+  "note": "Anm. 103"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 21,
+  "verse_from": 39,
+  "verse_to": 39,
+  "tuat": "T1218",
+  "page": 265,
+  "note": "Anm. 99"
+ },
+ {
+  "book": "Joshua",
+  "chapter": 24,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0223",
+  "page": 649,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 5,
+  "verse_from": 4,
+  "verse_to": 5,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 6,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0765",
+  "page": 1222,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 6,
+  "verse_from": 36,
+  "verse_to": 40,
+  "tuat": "T2806",
+  "page": 288,
+  "note": "Anm."
+ },
+ {
+  "book": "Judges",
+  "chapter": 7,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0765",
+  "page": 1222,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 7,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T1218",
+  "page": 265,
+  "note": "Anm."
+ },
+ {
+  "book": "Judges",
+  "chapter": 7,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0532",
+  "page": 632,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 8,
+  "verse_from": 5,
+  "verse_to": 6,
+  "tuat": "T2833",
+  "page": 459,
+  "note": "Anm."
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0825",
+  "page": 181,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0676",
+  "page": 180,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 8,
+  "verse_to": 999,
+  "tuat": "T0686",
+  "page": 323,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 14,
+  "verse_to": 16,
+  "tuat": "T2833",
+  "page": 459,
+  "note": "Anm."
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 28,
+  "verse_to": 30,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 9,
+  "verse_from": 30,
+  "verse_to": 30,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 10,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0828",
+  "page": 183,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 17,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "Judges",
+  "chapter": 20,
+  "verse_from": 38,
+  "verse_to": 38,
+  "tuat": "T0214",
+  "page": 623,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 2,
+  "verse_from": 5,
+  "verse_to": 6,
+  "tuat": "T0472",
+  "page": 568,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 2,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0077",
+  "page": 248,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 2,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0078",
+  "page": 250,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 2,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0077",
+  "page": 248,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 4,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0989",
+  "page": 114,
+  "note": ""
+ },
+ {
+  "book": "Ruth",
+  "chapter": 4,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0766",
+  "page": 1265,
+  "note": ""
+ },
+ {
+  "book": "I Samuel",
+  "chapter": 10,
+  "verse_from": 20,
+  "verse_to": 21,
+  "tuat": "T1917",
+  "page": 409,
+  "note": "Anm."
+ },
+ {
+  "book": "I Samuel",
+  "chapter": 14,
+  "verse_from": 45,
+  "verse_to": 45,
+  "tuat": "T1220",
+  "page": 281,
+  "note": "Anm."
+ },
+ {
+  "book": "I Samuel",
+  "chapter": 30,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "I Samuel",
+  "chapter": 30,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 1,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0766",
+  "page": 1299,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 1,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 2,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 6,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0397",
+  "page": 448,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 8,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0222",
+  "page": 639,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 8,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 8,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0512",
+  "page": 599,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 9,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 10,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1174,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 12,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0090",
+  "page": 270,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 12,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0298",
+  "page": 153,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 14,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T1220",
+  "page": 281,
+  "note": "Anm."
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 14,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 16,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 16,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0765",
+  "page": 1239,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 18,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 20,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 20,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 21,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0077",
+  "page": 248,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 23,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 23,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0295",
+  "page": 140,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 23,
+  "verse_from": 31,
+  "verse_to": 31,
+  "tuat": "T0834",
+  "page": 193,
+  "note": ""
+ },
+ {
+  "book": "II Samuel",
+  "chapter": 24,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T1044",
+  "page": 211,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 1,
+  "verse_from": 52,
+  "verse_to": 52,
+  "tuat": "T1220",
+  "page": 281,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 3,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1272,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 3,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T0766",
+  "page": 1273,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 7,
+  "verse_from": 46,
+  "verse_to": 46,
+  "tuat": "T2833",
+  "page": 459,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 8,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T1062",
+  "page": 254,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 9,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T1218",
+  "page": 264,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 9,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 10,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 11,
+  "verse_from": 26,
+  "verse_to": 40,
+  "tuat": "T1218",
+  "page": 249,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 11,
+  "verse_from": 40,
+  "verse_to": 40,
+  "tuat": "T1218",
+  "page": 259,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 12,
+  "verse_from": 1,
+  "verse_to": 20,
+  "tuat": "T1218",
+  "page": 249,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 12,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T1218",
+  "page": 259,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 14,
+  "verse_from": 25,
+  "verse_to": 28,
+  "tuat": "T0200",
+  "page": 553,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 14,
+  "verse_from": 25,
+  "verse_to": 26,
+  "tuat": "T1218",
+  "page": 246,
+  "note": "Anm."
+ },
+ {
+  "book": "I Kings",
+  "chapter": 14,
+  "verse_from": 25,
+  "verse_to": 28,
+  "tuat": "T3031",
+  "page": 289,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 21,
+  "verse_from": 15,
+  "verse_to": 16,
+  "tuat": "T1010",
+  "page": 134,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 22,
+  "verse_from": 19,
+  "verse_to": 23,
+  "tuat": "T2834",
+  "page": 465,
+  "note": ""
+ },
+ {
+  "book": "I Kings",
+  "chapter": 22,
+  "verse_from": 49,
+  "verse_to": 49,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0223",
+  "page": 646,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0223",
+  "page": 647,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 2,
+  "verse_to": 3,
+  "tuat": "T0223",
+  "page": 647,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 5,
+  "verse_to": 27,
+  "tuat": "T0223",
+  "page": 647,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 5,
+  "verse_to": 27,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 5,
+  "verse_to": 27,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 3,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0223",
+  "page": 647,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 4,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0472",
+  "page": 568,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 4,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0766",
+  "page": 1292,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 4,
+  "verse_from": 39,
+  "verse_to": 39,
+  "tuat": "T0766",
+  "page": 1292,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 4,
+  "verse_from": 42,
+  "verse_to": 42,
+  "tuat": "T0766",
+  "page": 1292,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 5,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 5,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 6,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0766",
+  "page": 1300,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 7,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T1219",
+  "page": 272,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 8,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T1044",
+  "page": 211,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 8,
+  "verse_from": 7,
+  "verse_to": 999,
+  "tuat": "T0131",
+  "page": 365,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 8,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0824",
+  "page": 177,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 8,
+  "verse_from": 8,
+  "verse_to": 999,
+  "tuat": "T0824",
+  "page": 178,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 8,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0824",
+  "page": 178,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 9,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0824",
+  "page": 177,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 9,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0824",
+  "page": 177,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0128",
+  "page": 363,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0132",
+  "page": 366,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 32,
+  "verse_to": 33,
+  "tuat": "T0824",
+  "page": 177,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 10,
+  "verse_from": 32,
+  "verse_to": 33,
+  "tuat": "T2833",
+  "page": 460,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 13,
+  "verse_from": 10,
+  "verse_to": 999,
+  "tuat": "T0135",
+  "page": 368,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 13,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T2833",
+  "page": 460,
+  "note": "Anm."
+ },
+ {
+  "book": "II Kings",
+  "chapter": 14,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0686",
+  "page": 323,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 14,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T0466",
+  "page": 565,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0140",
+  "page": 374,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0472",
+  "page": 568,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 15,
+  "verse_from": 19,
+  "verse_to": 20,
+  "tuat": "T0144",
+  "page": 378,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 16,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0138",
+  "page": 371,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 17,
+  "verse_from": 24,
+  "verse_to": 999,
+  "tuat": "T0839",
+  "page": 201,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 17,
+  "verse_from": 30,
+  "verse_to": 30,
+  "tuat": "T0831",
+  "page": 187,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0155",
+  "page": 388,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0472",
+  "page": 568,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 13,
+  "verse_to": 19,
+  "tuat": "T1168",
+  "page": 67,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0156",
+  "page": 391,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0144",
+  "page": 379,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 18,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0471",
+  "page": 567,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 19,
+  "verse_from": 14,
+  "verse_to": 999,
+  "tuat": "T0546",
+  "page": 712,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 19,
+  "verse_from": 37,
+  "verse_to": 37,
+  "tuat": "T0156",
+  "page": 391,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 20,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0454",
+  "page": 555,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 22,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 22,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0471",
+  "page": 567,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 23,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 23,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 24,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 24,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0472",
+  "page": 568,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 25,
+  "verse_from": 8,
+  "verse_to": 20,
+  "tuat": "T0166",
+  "page": 406,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 25,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 25,
+  "verse_from": 14,
+  "verse_to": 16,
+  "tuat": "T0223",
+  "page": 649,
+  "note": ""
+ },
+ {
+  "book": "II Kings",
+  "chapter": 25,
+  "verse_from": 27,
+  "verse_to": 999,
+  "tuat": "T0169",
+  "page": 413,
+  "note": ""
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T1218",
+  "page": 270,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 33,
+  "verse_to": 33,
+  "tuat": "T1218",
+  "page": 269,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 43,
+  "verse_to": 43,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 43,
+  "verse_to": 43,
+  "tuat": "T1218",
+  "page": 266,
+  "note": "Anm. 116"
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 2,
+  "verse_from": 48,
+  "verse_to": 48,
+  "tuat": "T1218",
+  "page": 271,
+  "note": "Anm. 172"
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 4,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 4,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 4,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T1218",
+  "page": 268,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 4,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T1218",
+  "page": 269,
+  "note": "Anm."
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 4,
+  "verse_from": 41,
+  "verse_to": 41,
+  "tuat": "T0142",
+  "page": 376,
+  "note": ""
+ },
+ {
+  "book": "I Chronicles",
+  "chapter": 8,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0090",
+  "page": 270,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 3,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0455",
+  "page": 556,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 10,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0223",
+  "page": 646,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 11,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T1218",
+  "page": 266,
+  "note": "Anm."
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 11,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T1218",
+  "page": 265,
+  "note": "Anm."
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 13,
+  "tuat": "T0200",
+  "page": 553,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 9,
+  "tuat": "T1218",
+  "page": 246,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 9,
+  "tuat": "T1218",
+  "page": 258,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 9,
+  "tuat": "T3031",
+  "page": 289,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 13,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T1218",
+  "page": 267,
+  "note": "Anm."
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 16,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0476",
+  "page": 570,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 17,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 20,
+  "verse_from": 37,
+  "verse_to": 37,
+  "tuat": "T0223",
+  "page": 648,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 25,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0676",
+  "page": 180,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 26,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0488",
+  "page": 576,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 27,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 32,
+  "verse_from": 2,
+  "verse_to": 3,
+  "tuat": "T0454",
+  "page": 555,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 32,
+  "verse_from": 30,
+  "verse_to": 30,
+  "tuat": "T0455",
+  "page": 556,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 34,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0474",
+  "page": 569,
+  "note": ""
+ },
+ {
+  "book": "II Chronicles",
+  "chapter": 36,
+  "verse_from": 18,
+  "verse_to": 19,
+  "tuat": "T0223",
+  "page": 649,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 2,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0834",
+  "page": 192,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 2,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0834",
+  "page": 193,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 2,
+  "verse_from": 44,
+  "verse_to": 44,
+  "tuat": "T0079",
+  "page": 252,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 4,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0214",
+  "page": 624,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 4,
+  "verse_from": 10,
+  "verse_to": 999,
+  "tuat": "T0163",
+  "page": 402,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 5,
+  "verse_from": 37,
+  "verse_to": 37,
+  "tuat": "T1686",
+  "page": 399,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 5,
+  "verse_from": 37,
+  "verse_to": 37,
+  "tuat": "T1085",
+  "page": 314,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 6,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0834",
+  "page": 192,
+  "note": ""
+ },
+ {
+  "book": "Ezra",
+  "chapter": 9,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 1,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T2472",
+  "page": 313,
+  "note": "Anm."
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 2,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0491",
+  "page": 579,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 6,
+  "verse_from": 1,
+  "verse_to": 2,
+  "tuat": "T0491",
+  "page": 579,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 7,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0834",
+  "page": 192,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 7,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0834",
+  "page": 193,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 7,
+  "verse_from": 47,
+  "verse_to": 47,
+  "tuat": "T0079",
+  "page": 252,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 9,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 10,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 11,
+  "verse_from": 34,
+  "verse_to": 34,
+  "tuat": "T1218",
+  "page": 266,
+  "note": "Anm."
+ },
+ {
+  "book": "Nehemiah",
+  "chapter": 12,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0460",
+  "page": 562,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 2,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T1170",
+  "page": 84,
+  "note": "Anm."
+ },
+ {
+  "book": "Job",
+  "chapter": 3,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0224",
+  "page": 656,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 5,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0222",
+  "page": 643,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 5,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0513",
+  "page": 600,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 5,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0765",
+  "page": 1218,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 6,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0491",
+  "page": 579,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 8,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T2835",
+  "page": 472,
+  "note": "Anm."
+ },
+ {
+  "book": "Job",
+  "chapter": 9,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0763",
+  "page": 1185,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 11,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 13,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0476",
+  "page": 570,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 15,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0686",
+  "page": 336,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 19,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 19,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0686",
+  "page": 329,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 22,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "Job",
+  "chapter": 28,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 28,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "Job",
+  "chapter": 29,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1268,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 29,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0224",
+  "page": 656,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 30,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0766",
+  "page": 1275,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 33,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0765",
+  "page": 1218,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 33,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0765",
+  "page": 1218,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 36,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0766",
+  "page": 1276,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 36,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T0839",
+  "page": 202,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 37,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 37,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1147,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 37,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0763",
+  "page": 1165,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 37,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0839",
+  "page": 202,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 38,
+  "verse_from": 35,
+  "verse_to": 35,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Job",
+  "chapter": 41,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T0763",
+  "page": 1122,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 2,
+  "verse_from": 8,
+  "verse_to": 9,
+  "tuat": "T0765",
+  "page": 1219,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 3,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1122,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 8,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T2820",
+  "page": 384,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 9,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0466",
+  "page": 565,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T1675",
+  "page": 382,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 14,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0763",
+  "page": 1131,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 16,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 18,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0532",
+  "page": 637,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 18,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1174,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 18,
+  "verse_from": 39,
+  "verse_to": 39,
+  "tuat": "T0766",
+  "page": 1294,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 19,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 19,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 21,
+  "verse_from": 3,
+  "verse_to": 5,
+  "tuat": "T0765",
+  "page": 1219,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 21,
+  "verse_from": 3,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1272,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 21,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1273,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 30,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0766",
+  "page": 1294,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 37,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0766",
+  "page": 1278,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 42,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 44,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0833",
+  "page": 189,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 45,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0686",
+  "page": 329,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 45,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0763",
+  "page": 1163,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 45,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 45,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0765",
+  "page": 1234,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 46,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0764",
+  "page": 1212,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 46,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0295",
+  "page": 141,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 46,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T2834",
+  "page": 467,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 46,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 49,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T2835",
+  "page": 471,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 49,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0514",
+  "page": 601,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 51,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1263,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 51,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0763",
+  "page": 1166,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 55,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0222",
+  "page": 644,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 58,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0222",
+  "page": 643,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 59,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 65,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1161,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 66,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T2834",
+  "page": 467,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 67,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T2473",
+  "page": 314,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0763",
+  "page": 1130,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 8,
+  "verse_to": 9,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 12,
+  "verse_to": 14,
+  "tuat": "T0763",
+  "page": 1119,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T2732",
+  "page": 256,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 68,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0763",
+  "page": 1137,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 72,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1274,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 73,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1176,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 75,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1294,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 75,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1136,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 76,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0513",
+  "page": 600,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 77,
+  "verse_from": 17,
+  "verse_to": 20,
+  "tuat": "T0766",
+  "page": 1272,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 77,
+  "verse_from": 18,
+  "verse_to": 19,
+  "tuat": "T0766",
+  "page": 1272,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 77,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0763",
+  "page": 1161,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 78,
+  "verse_from": 54,
+  "verse_to": 54,
+  "tuat": "T0763",
+  "page": 1142,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 78,
+  "verse_from": 69,
+  "verse_to": 69,
+  "tuat": "T0763",
+  "page": 1166,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 80,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T2473",
+  "page": 314,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 80,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T2800",
+  "page": 243,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 84,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0548",
+  "page": 717,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 86,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 86,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0763",
+  "page": 1110,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 89,
+  "verse_from": 6,
+  "verse_to": 7,
+  "tuat": "T0222",
+  "page": 644,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 89,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0499",
+  "page": 584,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 89,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0763",
+  "page": 1152,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 89,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0765",
+  "page": 1217,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 89,
+  "verse_from": 37,
+  "verse_to": 38,
+  "tuat": "T0222",
+  "page": 645,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 90,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0609",
+  "page": 864,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 91,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T1220",
+  "page": 281,
+  "note": "Anm."
+ },
+ {
+  "book": "Psalms",
+  "chapter": 91,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1114,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 92,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0763",
+  "page": 1130,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 95,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 96,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 97,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0763",
+  "page": 1152,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 97,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0765",
+  "page": 1217,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 97,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 103,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 104,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1122,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 104,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0686",
+  "page": 333,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 104,
+  "verse_from": 24,
+  "verse_to": 24,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 110,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0763",
+  "page": 1163,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 110,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1137,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 115,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0455",
+  "page": 557,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 135,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0399",
+  "page": 451,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 139,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0765",
+  "page": 1247,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 140,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1123,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 141,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0763",
+  "page": 1176,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 143,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1130,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 144,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0634",
+  "page": 934,
+  "note": ""
+ },
+ {
+  "book": "Psalms",
+  "chapter": 145,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 1,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0634",
+  "page": 929,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 3,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 3,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0763",
+  "page": 1136,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 3,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 6,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0634",
+  "page": 929,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 7,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0763",
+  "page": 1145,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 8,
+  "verse_from": 22,
+  "verse_to": 31,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 9,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0765",
+  "page": 1244,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 9,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0763",
+  "page": 1159,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 9,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1271,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 15,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0686",
+  "page": 336,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 15,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T2821",
+  "page": 386,
+  "note": "Anm."
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 15,
+  "verse_from": 16,
+  "verse_to": 17,
+  "tuat": "T0682",
+  "page": 224,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 15,
+  "verse_from": 16,
+  "verse_to": 17,
+  "tuat": "T0682",
+  "page": 233,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 16,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0682",
+  "page": 224,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 16,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0682",
+  "page": 242,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 16,
+  "verse_from": 27,
+  "verse_to": 27,
+  "tuat": "T0763",
+  "page": 1123,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 18,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0686",
+  "page": 333,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 18,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0686",
+  "page": 336,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 22,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0682",
+  "page": 224,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 22,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T0682",
+  "page": 227,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 22,
+  "verse_from": 21,
+  "verse_to": 21,
+  "tuat": "T0682",
+  "page": 225,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 22,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0682",
+  "page": 228,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 22,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0682",
+  "page": 236,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 23,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0682",
+  "page": 246,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 23,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0682",
+  "page": 246,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 23,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0682",
+  "page": 233,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 23,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0682",
+  "page": 237,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 25,
+  "verse_from": 21,
+  "verse_to": 22,
+  "tuat": "T0682",
+  "page": 229,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 25,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T2822",
+  "page": 395,
+  "note": "Anm."
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 26,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0766",
+  "page": 1275,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 30,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 31,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T2836",
+  "page": 475,
+  "note": "Anm."
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 31,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0480",
+  "page": 572,
+  "note": ""
+ },
+ {
+  "book": "Proverbs",
+  "chapter": 31,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0765",
+  "page": 1233,
+  "note": ""
+ },
+ {
+  "book": "Ecclesiastes",
+  "chapter": 10,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T2732",
+  "page": 256,
+  "note": "Anm."
+ },
+ {
+  "book": "Ecclesiastes",
+  "chapter": 12,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0514",
+  "page": 601,
+  "note": ""
+ },
+ {
+  "book": "Song of Songs",
+  "chapter": 4,
+  "verse_from": 9,
+  "verse_to": 10,
+  "tuat": "T0763",
+  "page": 1145,
+  "note": ""
+ },
+ {
+  "book": "Song of Songs",
+  "chapter": 4,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0765",
+  "page": 1221,
+  "note": ""
+ },
+ {
+  "book": "Song of Songs",
+  "chapter": 4,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0532",
+  "page": 627,
+  "note": ""
+ },
+ {
+  "book": "Song of Songs",
+  "chapter": 6,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T1230",
+  "page": 314,
+  "note": ""
+ },
+ {
+  "book": "Song of Songs",
+  "chapter": 7,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0765",
+  "page": 1244,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 5,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0454",
+  "page": 555,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 5,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0765",
+  "page": 1244,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 6,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T2834",
+  "page": 465,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 7,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 7,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0841",
+  "page": 206,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 7,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0392",
+  "page": 439,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 8,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 9,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1265,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 11,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T2820",
+  "page": 352,
+  "note": "Anm."
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 12,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 20,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1174,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 21,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0138",
+  "page": 372,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 22,
+  "verse_from": 15,
+  "verse_to": 18,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 22,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0457",
+  "page": 559,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 23,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0686",
+  "page": 341,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 25,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0763",
+  "page": 1121,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 26,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 27,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0763",
+  "page": 1143,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 28,
+  "verse_from": 1,
+  "verse_to": 4,
+  "tuat": "T0763",
+  "page": 1097,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 29,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T2835",
+  "page": 473,
+  "note": "Anm."
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 36,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T1168",
+  "page": 67,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 37,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T1168",
+  "page": 67,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 41,
+  "verse_from": 8,
+  "verse_to": 10,
+  "tuat": "T0634",
+  "page": 931,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 44,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0634",
+  "page": 931,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 49,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1110,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 51,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T2804",
+  "page": 273,
+  "note": "Anm."
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 52,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 53,
+  "verse_from": 7,
+  "verse_to": 9,
+  "tuat": "T0634",
+  "page": 931,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 54,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Isaiah",
+  "chapter": 66,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0214",
+  "page": 623,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 2,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 2,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T2825",
+  "page": 439,
+  "note": "Anm."
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 4,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 4,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0766",
+  "page": 1271,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 5,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 7,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 8,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0076",
+  "page": 247,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 9,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 10,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0516",
+  "page": 602,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 10,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 13,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T1062",
+  "page": 251,
+  "note": "Anm."
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 16,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0995",
+  "page": 119,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 16,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 16,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1302,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 17,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0634",
+  "page": 931,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 17,
+  "verse_from": 5,
+  "verse_to": 8,
+  "tuat": "T0682",
+  "page": 224,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 17,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0766",
+  "page": 1289,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 20,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0766",
+  "page": 1265,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 22,
+  "verse_from": 11,
+  "verse_to": 11,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 25,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T1229",
+  "page": 313,
+  "note": "Anm."
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 25,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0491",
+  "page": 579,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 26,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0214",
+  "page": 623,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 26,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 32,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0466",
+  "page": 565,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 32,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 33,
+  "verse_from": 33,
+  "verse_to": 33,
+  "tuat": "T0763",
+  "page": 1109,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 34,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0214",
+  "page": 623,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 35,
+  "verse_from": 26,
+  "verse_to": 26,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 36,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0466",
+  "page": 565,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 36,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0214",
+  "page": 621,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 36,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 36,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0214",
+  "page": 622,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 38,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0214",
+  "page": 624,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 38,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0222",
+  "page": 641,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 39,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0166",
+  "page": 406,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 39,
+  "verse_from": 9,
+  "verse_to": 30,
+  "tuat": "T0166",
+  "page": 406,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 39,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0166",
+  "page": 406,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 39,
+  "verse_from": 35,
+  "verse_to": 35,
+  "tuat": "T0517",
+  "page": 607,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 44,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T2820",
+  "page": 352,
+  "note": "Anm."
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 46,
+  "verse_from": 25,
+  "verse_to": 25,
+  "tuat": "T2820",
+  "page": 360,
+  "note": "Anm."
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 46,
+  "verse_from": 27,
+  "verse_to": 28,
+  "tuat": "T0634",
+  "page": 931,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 48,
+  "verse_from": 19,
+  "verse_to": 20,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 48,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 48,
+  "verse_from": 34,
+  "verse_to": 34,
+  "tuat": "T0223",
+  "page": 650,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 49,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 51,
+  "verse_from": 59,
+  "verse_to": 59,
+  "tuat": "T0468",
+  "page": 566,
+  "note": ""
+ },
+ {
+  "book": "Jeremiah",
+  "chapter": 52,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0079",
+  "page": 252,
+  "note": ""
+ },
+ {
+  "book": "Lamentations",
+  "chapter": 2,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0766",
+  "page": 1284,
+  "note": ""
+ },
+ {
+  "book": "Lamentations",
+  "chapter": 2,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0222",
+  "page": 641,
+  "note": ""
+ },
+ {
+  "book": "Lamentations",
+  "chapter": 2,
+  "verse_from": 19,
+  "verse_to": 19,
+  "tuat": "T0764",
+  "page": 1201,
+  "note": ""
+ },
+ {
+  "book": "Lamentations",
+  "chapter": 3,
+  "verse_from": 15,
+  "verse_to": 15,
+  "tuat": "T0763",
+  "page": 1185,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 8,
+  "verse_from": 14,
+  "verse_to": 15,
+  "tuat": "T0243",
+  "page": 27,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 8,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0541",
+  "page": 692,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 9,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0222",
+  "page": 641,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 13,
+  "verse_from": 17,
+  "verse_to": 999,
+  "tuat": "T0390",
+  "page": 433,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 14,
+  "verse_from": 13,
+  "verse_to": 14,
+  "tuat": "T2803",
+  "page": 269,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 14,
+  "verse_from": 19,
+  "verse_to": 20,
+  "tuat": "T2803",
+  "page": 269,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 16,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0764",
+  "page": 1204,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 16,
+  "verse_from": 44,
+  "verse_to": 44,
+  "tuat": "T2820",
+  "page": 383,
+  "note": "Anm."
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 17,
+  "verse_from": 22,
+  "verse_to": 23,
+  "tuat": "T0686",
+  "page": 333,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 20,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0763",
+  "page": 1191,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 23,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0686",
+  "page": 335,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 23,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0138",
+  "page": 371,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 23,
+  "verse_from": 23,
+  "verse_to": 23,
+  "tuat": "T0141",
+  "page": 375,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 24,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 24,
+  "verse_from": 17,
+  "verse_to": 23,
+  "tuat": "T0766",
+  "page": 1293,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 24,
+  "verse_from": 17,
+  "verse_to": 17,
+  "tuat": "T0766",
+  "page": 1302,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 26,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1284,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0079",
+  "page": 251,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0138",
+  "page": 371,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0141",
+  "page": 375,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0161",
+  "page": 400,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0529",
+  "page": 624,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 27,
+  "verse_from": 30,
+  "verse_to": 30,
+  "tuat": "T0763",
+  "page": 1183,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 28,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T2803",
+  "page": 269,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 29,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T2820",
+  "page": 352,
+  "note": "Anm."
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 30,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T2820",
+  "page": 352,
+  "note": "Anm."
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 30,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T2820",
+  "page": 360,
+  "note": "Anm."
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 30,
+  "verse_from": 18,
+  "verse_to": 18,
+  "tuat": "T2825",
+  "page": 439,
+  "note": "Anm."
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 31,
+  "verse_from": 2,
+  "verse_to": 999,
+  "tuat": "T0686",
+  "page": 333,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 32,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 34,
+  "verse_from": 29,
+  "verse_to": 29,
+  "tuat": "T0763",
+  "page": 1105,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 40,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0455",
+  "page": 556,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 40,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0095",
+  "page": 276,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 43,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0280",
+  "page": 92,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 43,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0634",
+  "page": 934,
+  "note": ""
+ },
+ {
+  "book": "Ezekiel",
+  "chapter": 47,
+  "verse_from": 1,
+  "verse_to": 12,
+  "tuat": "T0764",
+  "page": 1212,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 2,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0763",
+  "page": 1149,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 4,
+  "verse_from": 7,
+  "verse_to": 999,
+  "tuat": "T0686",
+  "page": 333,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 4,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0763",
+  "page": 1130,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 5,
+  "verse_from": 28,
+  "verse_to": 28,
+  "tuat": "T0227",
+  "page": 665,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 6,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0828",
+  "page": 183,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 7,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0763",
+  "page": 1111,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 9,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T2472",
+  "page": 313,
+  "note": "Anm."
+ },
+ {
+  "book": "Daniel",
+  "chapter": 11,
+  "verse_from": 5,
+  "verse_to": 999,
+  "tuat": "T0227",
+  "page": 665,
+  "note": ""
+ },
+ {
+  "book": "Daniel",
+  "chapter": 12,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T2567",
+  "page": 402,
+  "note": "Anm."
+ },
+ {
+  "book": "Hosea",
+  "chapter": 1,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Hosea",
+  "chapter": 2,
+  "verse_from": 20,
+  "verse_to": 20,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Hosea",
+  "chapter": 4,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0686",
+  "page": 331,
+  "note": ""
+ },
+ {
+  "book": "Hosea",
+  "chapter": 9,
+  "verse_from": 4,
+  "verse_to": 4,
+  "tuat": "T0766",
+  "page": 1302,
+  "note": ""
+ },
+ {
+  "book": "Hosea",
+  "chapter": 11,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0763",
+  "page": 1114,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 1,
+  "verse_from": 3,
+  "verse_to": 4,
+  "tuat": "T2833",
+  "page": 460,
+  "note": "Anm."
+ },
+ {
+  "book": "Amos",
+  "chapter": 2,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0078",
+  "page": 250,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 2,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0763",
+  "page": 1174,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 4,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 5,
+  "verse_from": 16,
+  "verse_to": 16,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 5,
+  "verse_from": 22,
+  "verse_to": 22,
+  "tuat": "T2821",
+  "page": 386,
+  "note": "Anm."
+ },
+ {
+  "book": "Amos",
+  "chapter": 6,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0995",
+  "page": 119,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 6,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T2833",
+  "page": 460,
+  "note": "Anm."
+ },
+ {
+  "book": "Amos",
+  "chapter": 7,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0076",
+  "page": 247,
+  "note": ""
+ },
+ {
+  "book": "Amos",
+  "chapter": 7,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0476",
+  "page": 570,
+  "note": ""
+ },
+ {
+  "book": "Jonah",
+  "chapter": 3,
+  "verse_from": 6,
+  "verse_to": 6,
+  "tuat": "T0766",
+  "page": 1284,
+  "note": ""
+ },
+ {
+  "book": "Jonah",
+  "chapter": 4,
+  "verse_from": 2,
+  "verse_to": 2,
+  "tuat": "T0763",
+  "page": 1110,
+  "note": ""
+ },
+ {
+  "book": "Micah",
+  "chapter": 1,
+  "verse_from": 3,
+  "verse_to": 4,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Micah",
+  "chapter": 3,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1259,
+  "note": ""
+ },
+ {
+  "book": "Micah",
+  "chapter": 4,
+  "verse_from": 14,
+  "verse_to": 14,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Micah",
+  "chapter": 5,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Micah",
+  "chapter": 6,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0686",
+  "page": 329,
+  "note": ""
+ },
+ {
+  "book": "Nahum",
+  "chapter": 2,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T0766",
+  "page": 1301,
+  "note": ""
+ },
+ {
+  "book": "Nahum",
+  "chapter": 3,
+  "verse_from": 8,
+  "verse_to": 8,
+  "tuat": "T2820",
+  "page": 360,
+  "note": "Anm."
+ },
+ {
+  "book": "Habakkuk",
+  "chapter": 3,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0766",
+  "page": 1272,
+  "note": ""
+ },
+ {
+  "book": "Habakkuk",
+  "chapter": 3,
+  "verse_from": 3,
+  "verse_to": 6,
+  "tuat": "T2477",
+  "page": 318,
+  "note": ""
+ },
+ {
+  "book": "Habakkuk",
+  "chapter": 3,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0513",
+  "page": 600,
+  "note": ""
+ },
+ {
+  "book": "Zephaniah",
+  "chapter": 3,
+  "verse_from": 1,
+  "verse_to": 1,
+  "tuat": "T0214",
+  "page": 623,
+  "note": ""
+ },
+ {
+  "book": "Haggai",
+  "chapter": 2,
+  "verse_from": 13,
+  "verse_to": 13,
+  "tuat": "T0763",
+  "page": 1186,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 6,
+  "verse_from": 5,
+  "verse_to": 5,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 7,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0078",
+  "page": 250,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 8,
+  "verse_from": 3,
+  "verse_to": 3,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 8,
+  "verse_from": 12,
+  "verse_to": 12,
+  "tuat": "T0763",
+  "page": 1136,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 9,
+  "verse_from": 10,
+  "verse_to": 10,
+  "tuat": "T0766",
+  "page": 1277,
+  "note": ""
+ },
+ {
+  "book": "Zechariah",
+  "chapter": 14,
+  "verse_from": 9,
+  "verse_to": 9,
+  "tuat": "T0457",
+  "page": 560,
+  "note": ""
+ },
+ {
+  "book": "Malachi",
+  "chapter": 2,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0003",
+  "page": 27,
+  "note": ""
+ },
+ {
+  "book": "Malachi",
+  "chapter": 3,
+  "verse_from": 0,
+  "verse_to": 0,
+  "tuat": "T0763",
+  "page": 1146,
+  "note": ""
+ },
+ {
+  "book": "Malachi",
+  "chapter": 3,
+  "verse_from": 7,
+  "verse_to": 7,
+  "tuat": "T0766",
+  "page": 1276,
+  "note": ""
+ }
+]

@@ -1,0 +1,5741 @@
+[
+ {
+  "cos": "1.1",
+  "title": "From the \"Book of Nut\"",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T3095"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.2",
+  "title": "From Coffin Texts Spell 714",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.5",
+  "title": "From Coffin Texts Spell 75",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.6",
+  "title": "From Coffin Texts Spell 76",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.8",
+  "title": "From Coffin Texts Spell 80",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.9",
+  "title": "From Papyrus Bremer-Rind",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "6-7",
+  "anet_title": "The Repulsing of the Dragon and the Creation",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "Weltschöpfung und Vernichtung des Drachen",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.10",
+  "title": "From Coffin Texts Spell 335 = Book of the Dead Spell 17",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.11",
+  "title": "Coffin Texts Spell 261",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.14",
+  "title": "From the Berlin \"Hymn to Ptah\"",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.15",
+  "title": "From the \"Memphite Theology\"",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "4-6",
+  "anet_title": "The Theology of Memphis",
+  "tuat": [
+   "T0822"
+  ],
+  "aot2": [
+   {
+    "from": 5,
+    "to": 6,
+    "title": "Ptah als Weltschöpfer",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.16",
+  "title": "From Papyrus Leiden I 350",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0611"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.17",
+  "title": "From Coffin Texts Spell 1130",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "7-8",
+  "anet_title": "All Men Created Equal in Opportunity",
+  "tuat": [
+   "T0434"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.19",
+  "title": "Coffin Text 157",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "10",
+  "anet_title": "The Mythological Origin of Certain Unclean Animals",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.20",
+  "title": "Book of the Dead 112",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.21",
+  "title": "The Repulsing of the Dragon",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "11-12",
+  "anet_title": "The Repulsing of the Dragon",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.22",
+  "title": "The Legend of Isis and the Name of Re",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "12-14",
+  "anet_title": "The God and His Unknown Name of Power",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.23",
+  "title": "The Legend of Astarte and the Tribute of the Sea",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "17-18",
+  "anet_title": "Astarte and the Tribute of the Sea",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 7,
+    "to": 8,
+    "title": "Mythus von der Göttin Astarte",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.24",
+  "title": "The Destruction of Mankind",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "10",
+  "anet_title": "Deliverance of Mankind from Destruction",
+  "tuat": [
+   "T0760"
+  ],
+  "aot2": [
+   {
+    "from": 3,
+    "to": 5,
+    "title": "Vernichtung des Menschengeschlechtes",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.25",
+  "title": "The Great Cairo Hymn of Praise to Amun-Re",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "365-367",
+  "anet_title": "A Hymn to Amon-Re",
+  "tuat": [
+   "T0600"
+  ],
+  "aot2": [
+   {
+    "from": 12,
+    "to": 15,
+    "title": "Preislied auf Amon Rê",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.26",
+  "title": "The Great Hymn to Osiris",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0624"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.28",
+  "title": "The Great Hymn to the Aten",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "369-371",
+  "anet_title": "The Hymn to the Aton",
+  "tuat": [
+   "T0604"
+  ],
+  "aot2": [
+   {
+    "from": 15,
+    "to": 18,
+    "title": "Echnatons großes Loblied auf die Sonne",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.29",
+  "title": "Prayer to Re-Harakhti",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.30",
+  "title": "The Song from the Tomb of King Intef",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "467",
+  "anet_title": "A Song of the Harper",
+  "tuat": [
+   "T0628"
+  ],
+  "aot2": [
+   {
+    "from": 28,
+    "to": 29,
+    "title": "Von der Vergänglichkeit alles Irdischen",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.31",
+  "title": "The Song from the Tomb of Neferhotep",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "33-34",
+  "anet_title": "The Good Fortune of the Dead",
+  "tuat": [
+   "T0629"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.32",
+  "title": "Execration Texts",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "328-329",
+  "anet_title": "The Execration of Asiatic Princes",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.33",
+  "title": "Dream Oracles",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "495",
+  "anet_title": "The Interpretation of Dreams",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.35",
+  "title": "Merikare",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "414-418",
+  "anet_title": "The Instruction for King Meri-ka-re",
+  "tuat": [
+   "T0598"
+  ],
+  "aot2": [
+   {
+    "from": 34,
+    "to": 36,
+    "title": "Aus der Lehre für König Merikerê",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.36",
+  "title": "Amenemhet",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "418-419",
+  "anet_title": "The Instruction of King Amen-em-het",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.38",
+  "title": "Sinuhe",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "18-22",
+  "anet_title": "The Story of Si-nuhe",
+  "tuat": [
+   "T0749"
+  ],
+  "aot2": [
+   {
+    "from": 55,
+    "to": 61,
+    "title": "Das Leben des Sinuhe und seine Abenteuer in Palästina",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.40",
+  "title": "The Two Brothers",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "23-25",
+  "anet_title": "The Story of Two Brothers",
+  "tuat": [
+   "T0820"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.42",
+  "title": "The Admonitions of an Egyptian Sage: the Admonitions of Ipuwer",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "441-444",
+  "anet_title": "The Admonitions of Ipu-wer",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 51,
+    "to": 55,
+    "title": "Mahnsprüche eines ägyptischen Weisen an einen König",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.43",
+  "title": "The Eloquent Peasant",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "407-410",
+  "anet_title": "The Protests of the Eloquent Peasant",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 33,
+    "to": 34,
+    "title": "Aus den Sprüchen des »beredten Bauern«",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.44",
+  "title": "The Complaints of Khakheperrē-Sonb",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.45",
+  "title": "The Prophecies of Neferti",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0285"
+  ],
+  "aot2": [
+   {
+    "from": 46,
+    "to": 48,
+    "title": "Prophezeiungen eines Priesters unter König Snefru",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.46",
+  "title": "Instruction of Any",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "420-421",
+  "anet_title": "The Instruction of Ani",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 37,
+    "to": 38,
+    "title": "Aus den Sprüchen des Ani",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.47",
+  "title": "Instruction of Amenemope",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "421-424",
+  "anet_title": "The Instruction of Amen-em-Opet",
+  "tuat": [
+   "T0682",
+   "T2818"
+  ],
+  "aot2": [
+   {
+    "from": 38,
+    "to": 46,
+    "title": "Die Sprüche des Amen(em)ope",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.49",
+  "title": "Papyrus Harris 500",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.50",
+  "title": "Cairo Love Songs",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.51",
+  "title": "Papyrus Chester Beatty I",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0627"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.52",
+  "title": "Ostracon Gardiner 304",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.53",
+  "title": "The Famine Stela",
+  "language": "Egyptian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "31-32",
+  "anet_title": "The Tradition of Seven Lean Years in Egypt",
+  "tuat": [
+   "T1044"
+  ],
+  "aot2": [
+   {
+    "from": 79,
+    "to": 79,
+    "title": "Sieben Jahre Hungersnot in Ägypten",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.55",
+  "title": "Elkunirsa and Asertu",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "519",
+  "anet_title": "El, Ashertu and the Storm-god",
+  "tuat": [
+   "T2787"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.57",
+  "title": "The Wrath of Telipinu",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "126-128",
+  "anet_title": "The Telepinus Myth",
+  "tuat": [
+   "T0729",
+   "T2782"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.58",
+  "title": "Appu and his Two Sons",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0738",
+   "T2788"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.60",
+  "title": "Plague Prayers of Mursili II",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "394-396",
+  "anet_title": "Plague Prayers of Mursilis",
+  "tuat": [
+   "T0589",
+   "T2632"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.61",
+  "title": "The \"Ritual Between the Pieces\"",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.65",
+  "title": "Ritual and Prayer to Ishtar of Nineveh",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.66",
+  "title": "The First Soldiers' Oath",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "353-354",
+  "anet_title": "The Soldiers’ Oath",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.68",
+  "title": "Purifying a House: a Ritual for the Infernal Deities",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1817"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.69",
+  "title": "The Storm God at Lihzina",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.70",
+  "title": "Establishing a New Temple for the Goddess of the Night",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1819"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.71",
+  "title": "The Queen of Kanesh and the Tale of Zalpa",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0725"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.72",
+  "title": "Proclamation of Anitta of Kuššar",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1186"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.73",
+  "title": "Crossing of the Taurus",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.74",
+  "title": "Deeds of Suppiluliuma",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "319",
+  "anet_title": "Suppiluliumas and the Egyptian Queen",
+  "tuat": [
+   "T1188"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.75",
+  "title": "The Hittite Conquest of Cyprus: Two Inscriptions of Suppiluliuma II",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0175"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.76",
+  "title": "The Proclamation of Telipinu",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0172",
+   "T2985"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.77",
+  "title": "Apology of Hattušili III",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0174"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.78",
+  "title": "Excerpt from an Oracle Report",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.80",
+  "title": "Hittite Proverbs",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.83",
+  "title": "Instructions to Priests and Temple Officials",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "207-210",
+  "anet_title": "Instructions for Temple Officials",
+  "tuat": [
+   "T0811"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.84",
+  "title": "Instructions to Commanders of Border Garrisons",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "210-211",
+  "anet_title": "From the Instructions for the Commander of the Border Guards",
+  "tuat": [
+   "T2986"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.85",
+  "title": "Instructions to the Royal Guard",
+  "language": "Hittite",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.86",
+  "title": "The Ba`lu Myth",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "129-142",
+  "anet_title": "Poems about Baal and Anath",
+  "tuat": [
+   "T0763",
+   "T2792"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.87",
+  "title": "Dawn and Dusk",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.88",
+  "title": "Ugaritic Prayer for a City Under Siege",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0592",
+   "T2643"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.89",
+  "title": "The Prayer of Nabonidus (4QPrNab)",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.90",
+  "title": "Ugaritic Birth Omens",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0282"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.91",
+  "title": "Ugaritic Lunar Omens",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.92",
+  "title": "Ugaritic Extispicy",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0283"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.93",
+  "title": "Ugaritic Dream Omens",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.94",
+  "title": "Ugaritic Liturgy Against Venomous Reptiles",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0349"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.95",
+  "title": "Ugaritic Rites for the Vintage (KTU 1.41//1.87)",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.96",
+  "title": "Ugaritic Incantation Against Sorcery",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.97",
+  "title": "'Ilu on a Toot",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0348",
+   "T3009"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.98",
+  "title": "A Punic Sacrificial Tariff",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0086"
+  ],
+  "aot2": [
+   {
+    "from": 448,
+    "to": 449,
+    "title": "Der Opfertarif von Marseille (um 300)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.99",
+  "title": "The Aramaic Text in Demotic Script",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0837"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.100",
+  "title": "A Ugaritic Incantation Against Serpents and Sorcerers",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1833"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.102",
+  "title": "The Kirta Epic",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "142-149",
+  "anet_title": "The Legend of King Keret",
+  "tuat": [
+   "T0765",
+   "T2799"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.103",
+  "title": "The 'Aqhatu Legend",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "149-155",
+  "anet_title": "The Tale of Aqhat",
+  "tuat": [
+   "T0766",
+   "T2803"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.105",
+  "title": "The Patrons of the Ugaritic Dynasty (KTU 1.161)",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1829",
+   "T3003"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.106",
+  "title": "Hippiatric Texts",
+  "language": "West Semitic",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2109"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.111",
+  "title": "Epic of Creation",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "60-72, 501-503",
+  "anet_title": "The Creation Epic",
+  "tuat": [
+   "T0710",
+   "T2774"
+  ],
+  "aot2": [
+   {
+    "from": 108,
+    "to": 129,
+    "title": "Das babylonische Weltschöpfungslied »Als droben«",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.112",
+  "title": "The Theogony of Dunnu",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "517-518",
+  "anet_title": "A Babylonian Theogony",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.115",
+  "title": "Prayer to Gods of the Night",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "390-391",
+  "anet_title": "Prayer to the Gods of the Night",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.116",
+  "title": "Diurnal Prayers of Diviners",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.117",
+  "title": "The Shamash Hymn",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "387-389",
+  "anet_title": "Hymn to the Sun-god",
+  "tuat": [
+   "T2614"
+  ],
+  "aot2": [
+   {
+    "from": 242,
+    "to": 248,
+    "title": "Hymnen an den Sonnengott",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.118",
+  "title": "A Neo-Babylonian Lament for Tammuz",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2616"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.120",
+  "title": "Mesopotamian Omens",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.122",
+  "title": "The Installation of the Storm God's High Priestess",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.123",
+  "title": "The Zukru Festival",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.124",
+  "title": "Six Months of Ritual Supervision by the Diviner",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.125",
+  "title": "Two Months Joined by the Underworld, with Barring and Opening of Doors",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.126",
+  "title": "Two  Kissu Festivals",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.127",
+  "title": "A Psephomancy Ritual from Assur",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.128",
+  "title": "Love Lyrics of Nabu and Tashmetu",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.129",
+  "title": "The Adapa Story",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "101-103",
+  "anet_title": "Adapa",
+  "tuat": [
+   "T0795"
+  ],
+  "aot2": [
+   {
+    "from": 143,
+    "to": 146,
+    "title": "Der Adapa-Mythos",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.130",
+  "title": "Atra-Hasis",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "104-106, 512-514",
+  "anet_title": "Atrahasis",
+  "tuat": [
+   "T0717",
+   "T2775"
+  ],
+  "aot2": [
+   {
+    "from": 201,
+    "to": 202,
+    "title": "Altbabylonisches Fragment",
+    "excerpt": true
+   },
+   {
+    "from": 203,
+    "to": 206,
+    "title": "Assyrischer Text",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.132",
+  "title": "Gilgamesh",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "72-99, 503-507",
+  "anet_title": "The Epic of Gilgamesh",
+  "tuat": [
+   "T0718"
+  ],
+  "aot2": [
+   {
+    "from": 150,
+    "to": 186,
+    "title": "Die Rezension der Bibliothek Assurbânipals",
+    "excerpt": false
+   },
+   {
+    "from": 186,
+    "to": 196,
+    "title": "Das Gilgameš-Epos in altbabylonischer Rezension",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.133",
+  "title": "The Birth Legend of Sargon of Akkad",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "119",
+  "anet_title": "The Legend of Sargon",
+  "tuat": [
+   "T0797"
+  ],
+  "aot2": [
+   {
+    "from": 234,
+    "to": 235,
+    "title": "Die Geburtslegende Sargons",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.134",
+  "title": "Babylonian King Lists",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "271, 272, 566-567",
+  "anet_title": "The Babylonian King List B, The Babylonian King List A, A Seleucid King List",
+  "tuat": [
+   "T1153"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.135",
+  "title": "Assyrian King Lists",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "564-566",
+  "anet_title": "The Assyrian King List",
+  "tuat": [
+   "T1152"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.136",
+  "title": "Assyrian Eponym Canon",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1154"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.137",
+  "title": "Babylonian Chronicle",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "301-307",
+  "anet_title": "The Neo-Babylonian Empire and its Successors",
+  "tuat": [
+   "T0163",
+   "T1156"
+  ],
+  "aot2": [
+   {
+    "from": 359,
+    "to": 361,
+    "title": "Babylonische Chronik",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "1.138",
+  "title": "The Weidner Chronicle",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.139",
+  "title": "A Hymn Celebrating Assurnasirpal II's Campaigns to the West",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.141",
+  "title": "A Hymn to Nanaya with a Blessing for Sargon II",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.147",
+  "title": "The Adad-Guppi Autobiography",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "560-562",
+  "anet_title": "The Mother of Nabonidus",
+  "tuat": [
+   "T0414"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.148",
+  "title": "The Autobiography of Idrimi",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0179"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.149",
+  "title": "The Marduk Prophecy",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0258"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.150",
+  "title": "The Dynastic Prophecy",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.151",
+  "title": "Dialogue between a Man and his God",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0668"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.152",
+  "title": "A Sufferer's Salvation",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.153",
+  "title": "The Poem of the Righteous Sufferer",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "596-600; 434",
+  "anet_title": "Ludlul Bēl Nēmeqi",
+  "tuat": [
+   "T0667"
+  ],
+  "aot2": [
+   {
+    "from": 273,
+    "to": 281,
+    "title": "Die Geschichte eines Leidenden und seine Erlösung",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.154",
+  "title": "The Babylonian Theodicy",
+  "language": "Akkadian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "601-604",
+  "anet_title": "The Babylonian Theodicy",
+  "tuat": [
+   "T0670"
+  ],
+  "aot2": [
+   {
+    "from": 287,
+    "to": 291,
+    "title": "Klage eines Weisen über die Ungerechtigkeit der Welt",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "1.159",
+  "title": "Enki and Ninmah",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0694"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.160",
+  "title": "The Exaltation of Inanna",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2770"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.162",
+  "title": "To Nanshe",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.163",
+  "title": "The Blessing of Nisaba by Enki",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.164",
+  "title": "Letter-Prayer of King Sin-Iddinam to Nin-Isina",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.166",
+  "title": "Lamentation over the Destruction of Ur",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.167",
+  "title": "A \"Non-Canonical\" Incantation",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.169A",
+  "title": "The Women's Oath",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.169B",
+  "title": "Bridegroom, Spend the Night in our House Till Dawn",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.169C",
+  "title": "Love by the Light of the Moon",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.170",
+  "title": "Enmerkar and the Lord of Aratta",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2766"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.171",
+  "title": "Gilgamesh and Akka",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "45-47",
+  "anet_title": "Gilgamesh and Agga",
+  "tuat": [
+   "T0709"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.172",
+  "title": "The Birth of Shulgi in the Temple of Nippur",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.174",
+  "title": "Sumerian Proverb Collection 3",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0643"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.176",
+  "title": "Shuruppak",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0658"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.177",
+  "title": "Ur-Ninurta",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.178",
+  "title": "The Heron and the Turtle",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.179",
+  "title": "\"Man and his God\"",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "589-591",
+  "anet_title": "Man and His God",
+  "tuat": [
+   "T0665"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "1.180",
+  "title": "The Disputation Between Ewe and Wheat",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.181",
+  "title": "The Disputation Between the Hoe and the Plow",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.182",
+  "title": "The Disputation Between Bird and Fish",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.183",
+  "title": "The Disputation Between Summer and Winter",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "1.185",
+  "title": "The Dialogue Between a Supervisor and a Scribe",
+  "language": "Sumerian",
+  "genre": "Canonical Compositions",
+  "volume": 1,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.1",
+  "title": "The Tomb Biography of Ahmose of Nekheb",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "233-234",
+  "anet_title": "The Expulsion of the Hyksos",
+  "tuat": [
+   "T0438"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.2A",
+  "title": "The Annals of Thutmose III",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "234 B-238",
+  "anet_title": "The Annals in Karnak",
+  "tuat": [
+   "T1214"
+  ],
+  "aot2": [
+   {
+    "from": 82,
+    "to": 88,
+    "title": "Thutmosis III.: Berichte über die Feldzüge in Asien – Aus den »Annalen«",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "2.2B",
+  "title": "The Gebel Barkal Stela of Thutmose III",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "238C, 240D-C",
+  "anet_title": "The Barkal Stela",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.2C",
+  "title": "The Armant Stela of Thutmose III",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "234 A",
+  "anet_title": "The Armant Stela",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.3",
+  "title": "The Memphis and Karnak Stelae of Amenhotep II",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "245-247",
+  "anet_title": "The Memphis and Karnak Stelae",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 90,
+    "to": 91,
+    "title": "Amenhotep II.: Feldzug in Asien – Inschrift auf einer Stele im Tempel von Karnak",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "2.4A",
+  "title": "Karnak, Campaign from Sile to Pa-Canaan, Year 1",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "254C, 254A, 254D",
+  "anet_title": "Campaigns of Seti I in Asia",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.4B",
+  "title": "First Beth-Shan Stela, Year 1",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "253-254",
+  "anet_title": "A Campaign of Seti I in Northern Palestine",
+  "tuat": [
+   "T1215"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.4C",
+  "title": "Karnak, Campaign to Yenoam and Lebanon (Year 1 or Later)",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "254C",
+  "anet_title": "Campaigns of Seti I in Asia",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.4D",
+  "title": "Second Beth-Shan Stela, Year Lost",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "255",
+  "anet_title": "Beth-Shan Stelae of Seti I and Ramses II",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.4E",
+  "title": "Karnak, Campaign Against the Hittites (Undated)",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.4F",
+  "title": "Karnak, Campaign Against the Libyans (Undated)",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.4G",
+  "title": "Karnak, Campaign Against Qadesh and Amurru (Undated)",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.5A",
+  "title": "The Battle of Qadesh — The Poem, or Literary Record",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "255-256",
+  "anet_title": "The Asiatic Campaigning of Ramses II",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.5B",
+  "title": "The Battle of Qadesh — the \"Bulletin\" Text",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.6",
+  "title": "The (Israel) Stela of Merneptah",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "376-378",
+  "anet_title": "Hymn of Victory of Mer-ne-ptah (The “Israel Stela”)",
+  "tuat": [
+   "T0199"
+  ],
+  "aot2": [
+   {
+    "from": 20,
+    "to": 25,
+    "title": "Siegeslied auf König Menephta (»Israelstele«)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.7",
+  "title": "The Victory Stela of King Piye (Piankhy)",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0201"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.12",
+  "title": "Book of the Dead 125",
+  "language": "Egyptian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "34-36",
+  "anet_title": "The Protestation of Guiltlessness",
+  "tuat": [
+   "T0435"
+  ],
+  "aot2": [
+   {
+    "from": 9,
+    "to": 12,
+    "title": "Die Bekenntnisse des Verstorbenen vor den Totenrichtern",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.16",
+  "title": "The Ten Year Annals of Great King Muršili II of Hatti",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0173"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.17A",
+  "title": "Treaty Between Šuppiluliuma and Aziru",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.17B",
+  "title": "Treaty Between Muršili and Duppi-Tešub",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.18",
+  "title": "The Treaty of Tudhaliya IV with Kurunta of Tarhuntašša",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1184"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.19",
+  "title": "Hittite Laws",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0008",
+   "T2984"
+  ],
+  "aot2": [
+   {
+    "from": 423,
+    "to": 431,
+    "title": "Hettitische Gesetze",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.21",
+  "title": "Azatiwata",
+  "language": "Hittite",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1193"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.23",
+  "title": "The Inscription of King Mesha",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "320-321",
+  "anet_title": "The Moabite Stone",
+  "tuat": [
+   "T0223"
+  ],
+  "aot2": [
+   {
+    "from": 440,
+    "to": 442,
+    "title": "Die Mešaʿ-Inschrift (um 840)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.24",
+  "title": "The Amman Citadel Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.25",
+  "title": "The Tell Sırān Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1230"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.27",
+  "title": "The Deir 'Alla Plaster Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0295",
+   "T2833"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.28",
+  "title": "The Siloam Tunnel Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "321",
+  "anet_title": "The Siloam Inscription",
+  "tuat": [
+   "T0454"
+  ],
+  "aot2": [
+   {
+    "from": 445,
+    "to": 445,
+    "title": "Die Siloah-Inschrift (um 700)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.29",
+  "title": "The Inscription of King Yahimilk",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "653-654",
+  "anet_title": "Yehimilk of Byblos",
+  "tuat": [
+   "T0498"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.30",
+  "title": "The Kulamuwa Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "654-655",
+  "anet_title": "Kilamuwa of Y’dy-Sam’al",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 442,
+    "to": 443,
+    "title": "Inschrift des Kilamu aus Zendschirli (um 825)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.31",
+  "title": "The Azatiwada Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1193"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.32",
+  "title": "The Inscription of King Yehawmilk",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "656",
+  "anet_title": "Yehawmilk of Byblos",
+  "tuat": [
+   "T0501"
+  ],
+  "aot2": [
+   {
+    "from": 446,
+    "to": 446,
+    "title": "Inschrift des Jeḥaw-melek von Byblos (um 450)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.33",
+  "title": "The Melqart Stela",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0215"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.34",
+  "title": "Hadad-yith'i",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0222"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.35",
+  "title": "The Inscription of Zakkur, King of Hamath",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "655-656",
+  "anet_title": "Zakir of Hamat and Lu`ath",
+  "tuat": [
+   "T0216"
+  ],
+  "aot2": [
+   {
+    "from": 443,
+    "to": 444,
+    "title": "Inschrift des Königs Zakir von Ḥamath (um 800)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.36",
+  "title": "The Hadad Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1228"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.37",
+  "title": "The Panamuwa Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0217"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.38",
+  "title": "The Bar-Rakib Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0218"
+  ],
+  "aot2": [
+   {
+    "from": 445,
+    "to": 445,
+    "title": "Bau-Inschrift des Bar-rekub aus Zendschirli (um 730)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.39",
+  "title": "The Tell Dan Stele",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0824"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.40",
+  "title": "The Hazael Booty Inscriptions",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0825"
+  ],
+  "aot2": [
+   {
+    "from": 344,
+    "to": 344,
+    "title": "Inschrift Salmanassars III. auf einer erbeuteten Marmorperle",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "2.41",
+  "title": "The Aswan Dedicatory Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.42",
+  "title": "The Ekron Inscription of Akhayus",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0833"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.43",
+  "title": "A Nabataean Commemorative Inscription from 'Avdat",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.45",
+  "title": "A Nabataean Inscription Containing Religious Laws from the Atargatis Temple at Petra",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.47A",
+  "title": "Kuntillet 'Ajrud: Inscribed Pithos 1",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0464",
+   "T2474"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.47B",
+  "title": "Kuntillet 'Ajrud: Inscribed Pithos 2",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0463",
+   "T2475"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.47C",
+  "title": "Kuntillet 'Ajrud: the Two-line Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.47D",
+  "title": "Kuntillet 'Ajrud: Plaster Wall Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0462",
+   "T2476"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.48",
+  "title": "The Jerusalem Pomegranate",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.49",
+  "title": "Jerusalem Ostracon",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.50",
+  "title": "The Temple of the Lord Ostracon",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.51B",
+  "title": "Silver Bowl (Brooklyn Museum 54.50.36)",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.51C",
+  "title": "Silver Bowl (Brooklyn Museum 54.50.32)",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.51D",
+  "title": "",
+  "language": "",
+  "genre": "",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.52",
+  "title": "Khirbet el-Qom",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0455"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.53",
+  "title": "The Khirbet Beit Lei Cave Inscriptions",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0457"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.54",
+  "title": "The Royal Steward Inscription",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0456"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.55",
+  "title": "The Sarcophagus Inscription of 'Ahirom, King of Byblos",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "661",
+  "anet_title": "Ahiram of Byblos",
+  "tuat": [
+   "T0497"
+  ],
+  "aot2": [
+   {
+    "from": 440,
+    "to": 440,
+    "title": "Inschrift des Ithobaʿal aus Byblos (um 1250)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.56",
+  "title": "The Sarcophagus Inscription of Tabnit, King of Sidon",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "662",
+  "anet_title": "Tabnit of Sidon",
+  "tuat": [
+   "T0504"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.57",
+  "title": "The Sarcophagus Inscription of 'Eshmun`azor, King of Sidon",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "662",
+  "anet_title": "Eshmun`azar of Sidon",
+  "tuat": [
+   "T0505"
+  ],
+  "aot2": [
+   {
+    "from": 446,
+    "to": 447,
+    "title": "Die Ešmun-ʿazar-Inschrift aus Sidon (um 450)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.58",
+  "title": "The Funerary Inscription from Pyrgi",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0516"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.59",
+  "title": "The Tomb Inscription of Si'gabbar, Priest of Sahar",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0483"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.60",
+  "title": "Offering Table from the Memphis Serapeum",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.61",
+  "title": "Funerary Stela (Brussels E. 4716)",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.62",
+  "title": "Funerary Stela from Saqqarah",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.64",
+  "title": "Funerary Stela (Carpentras)",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.66",
+  "title": "Tombstone Inscription (Greco-Roman Museum 18361)",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.68",
+  "title": "The Nabataean Tomb Inscription of Halafu at Madā''in Sālih",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.82",
+  "title": "The Inscription of Bar Ga'yah and Mati`el from Sefire",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "659-661",
+  "anet_title": "The Treaty between KTK and Arpad",
+  "tuat": [
+   "T0021"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.83",
+  "title": "The Ketef Hinnom Amulets",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2472"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.84",
+  "title": "The El Khadr Arrowheads",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.85",
+  "title": "The Gezer Calendar",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "320",
+  "anet_title": "The Gezer Calendar",
+  "tuat": [
+   "T0076"
+  ],
+  "aot2": [
+   {
+    "from": 444,
+    "to": 444,
+    "title": "Die »Kalender«-Inschrift aus Gezer (9. Jahrh.)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.86",
+  "title": "An Amulet from Arslan Tash",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "658",
+  "anet_title": "The Amulet from Arslan Tash",
+  "tuat": [
+   "T0391"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.87",
+  "title": "The Tel Dan Bowl",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.88",
+  "title": "Inscribed Nimrud Ivories",
+  "language": "West Semitic",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.90",
+  "title": "Inscription of Narāmsîn: Deification of the King",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.93",
+  "title": "Shu-ilishu",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.94",
+  "title": "Ishme-Dagan",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.95",
+  "title": "Lipit-Eshtar",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.96",
+  "title": "Ur-Ninurta",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.97",
+  "title": "Ur-dukuga",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.99A",
+  "title": "Nur-Adad",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.101B",
+  "title": "Warad-Sin",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.102A",
+  "title": "Rim-Sin",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.102B",
+  "title": "Rim-Sin",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.107B",
+  "title": "Hammu-rapi",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.110",
+  "title": "Ekallatum — Shamshi-Addu",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.113A",
+  "title": "Kurkh Monolith",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "277-278",
+  "anet_title": "[Shalmaneser III] Annalistic Reports (i 29-ii 13)",
+  "tuat": [
+   "T0127"
+  ],
+  "aot2": [
+   {
+    "from": 340,
+    "to": 342,
+    "title": "Salmanassars III. erster Zug gegen Damaskus (854)",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "2.113C",
+  "title": "Annals\" Calah Bulls",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "279-280",
+  "anet_title": "[Shalmaneser III] Annalistic Reports (Bull Inscription)",
+  "tuat": [
+   "T0129"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.113D",
+  "title": "Annals: Marble Slab",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0132"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.113E",
+  "title": "Kurba'il Statue",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.113F",
+  "title": "Black Obelisk",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "278-281",
+  "anet_title": "[Shalmaneser III] Annalistic Reports (Black Obelisk)",
+  "tuat": [
+   "T0128"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.113G",
+  "title": "Assur Basalt Statue",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "280",
+  "anet_title": "[Shalmaneser III] Various Inscriptions (a)",
+  "tuat": [
+   "T0130"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.113H",
+  "title": "Black Stone Cylinder",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "281",
+  "anet_title": "[Shalmaneser III] Various Inscriptions (c)",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.113I",
+  "title": "Black Stone Cylinder",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "281",
+  "anet_title": "[Shalmaneser III] Various Inscriptions (c)",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.114B",
+  "title": "Pazarcik / Maraş Stela",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1167"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.114E",
+  "title": "Saba'a Stela",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "282",
+  "anet_title": "[Adad-Nirari III] (b) Saba’a Stela",
+  "tuat": [
+   "T0136"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.114F",
+  "title": "Tell al Rimah Stela",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0135"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.115A",
+  "title": "Šamši-ilu — Stone Lions Inscription",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.115B",
+  "title": "Ninurta-kudurrı-usur — Suhu Annals #2",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1170"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.116",
+  "title": "Shalmaneser IV — Pazaricik / Maraş Stela",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1167"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.117A",
+  "title": "The Calah Annals",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "282-283",
+  "anet_title": "[Tiglath-Pileser III] Annalistic Records (103-133)",
+  "tuat": [
+   "T0138"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.117B",
+  "title": "The Iran Stela",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.117C",
+  "title": "Summary Inscription 4",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "283-284",
+  "anet_title": "[Tiglath-Pileser III] Annalistic Records (1-34)",
+  "tuat": [
+   "T0139"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.117D",
+  "title": "Summary Inscription 7",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0140"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.117E",
+  "title": "Summary Inscription 8",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0141"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.117F",
+  "title": "Summary Inscription 9–10",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0142"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.118A",
+  "title": "The Annals",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "285",
+  "anet_title": "[Sargon II] From Annalistic Reports (23-57)",
+  "tuat": [
+   "T0144"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.118D",
+  "title": "Nimrud Prisms D & E",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0146"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.118I",
+  "title": "The Cylinder Inscription",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0152"
+  ],
+  "aot2": [
+   {
+    "from": 349,
+    "to": 350,
+    "title": "Zylinderinschrift Sargons",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "2.118J",
+  "title": "The Tang-i Var Inscription",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.119A",
+  "title": "Sennacherib's First Campaign: Against Merodach-baladan",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.119B",
+  "title": "Sennacherib's Siege of Jerusalem",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "287-288",
+  "anet_title": "[Sennacherib] (a) The Siege of Jerusalem",
+  "tuat": [
+   "T0155",
+   "T1168"
+  ],
+  "aot2": [
+   {
+    "from": 352,
+    "to": 354,
+    "title": "Sanheribs Feldzug gegen Jerusalem (701)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.119C",
+  "title": "Sennacherib — Lachish Relief Inscription",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 354,
+    "to": 354,
+    "title": "Sanherib vor Lachiš (701)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.119D",
+  "title": "Sennacherib: the \"Azekah\" Inscription",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.119E",
+  "title": "Sennacherib: the Capture and Destruction of Babylon",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.122B",
+  "title": "Nebuchadnezzar II'S Restoration of E-urimin-ankia",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.123A",
+  "title": "The Sippar Cylinder of Nabonidus",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.123B",
+  "title": "Nabonidus' Rebuilding of E-lugal-galga-sisa",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.124",
+  "title": "Cyrus Cylinder",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "315-316",
+  "anet_title": "Cyrus",
+  "tuat": [
+   "T0168"
+  ],
+  "aot2": [
+   {
+    "from": 368,
+    "to": 370,
+    "title": "Tonzylinder des Kyros (538)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.127",
+  "title": "Abbael's Gift of Alalakh (AT 1)",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0177"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.128",
+  "title": "The Agreement Between Ir-addu and Niqmepa (AT 2)",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1211"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.129",
+  "title": "Agreement Between Pillia and Idrimi (AT 3)",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1210"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.130",
+  "title": "The Laws of Eshnunna",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "161-163",
+  "anet_title": "The Laws of Eshnunna",
+  "tuat": [
+   "T0004"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.131",
+  "title": "The Laws of Hammurabi",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "163-180",
+  "anet_title": "The Code of Hammurabi",
+  "tuat": [
+   "T0005"
+  ],
+  "aot2": [
+   {
+    "from": 380,
+    "to": 410,
+    "title": "Das Gesetzbuch des Ḫammurapi",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.132",
+  "title": "The Middle Assyrian Laws",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "180-188",
+  "anet_title": "The Middle Assyrian Laws",
+  "tuat": [
+   "T0006"
+  ],
+  "aot2": [
+   {
+    "from": 412,
+    "to": 422,
+    "title": "Altassyrische Gesetze",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.133",
+  "title": "The Neo-Babylonian Laws",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "197-198",
+  "anet_title": "The Neo-Babylonian Laws",
+  "tuat": [
+   "T0007"
+  ],
+  "aot2": [
+   {
+    "from": 422,
+    "to": 423,
+    "title": "Neubabylonische Gesetze",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "2.134",
+  "title": "The Edicts of Samsu-iluna and his Successors",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.135",
+  "title": "The \"Sun Disk\" Tablet of Nabū-apla-iddina",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.136",
+  "title": "Will of Ammitaku Leader of Alalakh",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1010"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.137",
+  "title": "Land Grant AT 456",
+  "language": "Akkadian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0178"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.138A",
+  "title": "Ur-Nammu",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.138D",
+  "title": "Ur-Nammu",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.139C",
+  "title": "Shulgi",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.140B",
+  "title": "Amar-Suena",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.142",
+  "title": "Ibbi-Sin",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.143",
+  "title": "Lugal-murube Son of Zuzu",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.152",
+  "title": "Reforms of Uru-inimgina",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "2.153",
+  "title": "The Laws of Ur-Nammu",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "523-525",
+  "anet_title": "The Laws of Ur-Nammu",
+  "tuat": [
+   "T0002"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.154",
+  "title": "The Laws of Lipit-Ishtar",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "159-161",
+  "anet_title": "Lipit-Ishtar Lawcode",
+  "tuat": [
+   "T0003"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "2.155",
+  "title": "The Cylinders of Gudea",
+  "language": "Sumerian",
+  "genre": "Monumental Inscriptions",
+  "volume": 2,
+  "anet_pages": "268-269",
+  "anet_title": "Gudea, ENSI of Lagash",
+  "tuat": [
+   "T2602",
+   "T0232"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.1B",
+  "title": "The Heqanakht Letters",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.2",
+  "title": "The Craft of the Scribe",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "475-479",
+  "anet_title": "A Satirical Letter",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.3",
+  "title": "Praise of Pi-Ramessu (Papyrus Anastasi I)",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "471",
+  "anet_title": "In Praise of the City Ramses",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 106,
+    "to": 107,
+    "title": "Lob der Stadt Ramses: Aus einem Musterbriefe",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "3.4",
+  "title": "A Report of Escaped Laborers (Papyrus Anastasi V)",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "259",
+  "anet_title": "The Pursuit of Runaway Slaves",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.5",
+  "title": "A Report of Bedouin (Papyrus Anastasi VI)",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "259",
+  "anet_title": "The Report of a Frontier Official",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 97,
+    "to": 97,
+    "title": "Sethos II.: Durchlaß edomitischer Beduinen über die ägyptische Grenze",
+    "excerpt": true
+   }
+  ]
+ },
+ {
+  "cos": "3.9",
+  "title": "Papyri Rollin and Lee (Magic in the Harem Conspiracy against Ramses III)",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.11",
+  "title": "Semitic Slaves on a Middle Kingdom Estate (P. Brooklyn 35.1446)",
+  "language": "Egyptian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.31",
+  "title": "Letter from Hattušili III of Hatti to Kadašman-Enlil II of Babylon",
+  "language": "Hittite",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.33",
+  "title": "The Case Against Ura-tarhunta and his Father Ukkura",
+  "language": "Hittite",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2987"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.35",
+  "title": "KUB 38.2",
+  "language": "Hittite",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.37",
+  "title": "From Büyükkale, Building A, Rooms 1–2",
+  "language": "Hittite",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.38",
+  "title": "FROM Büyükkale, Building A, Rooms 4–5",
+  "language": "Hittite",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.41",
+  "title": "The Mesad Hashavyahu (Yavneh Yam) Ostracon",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "568",
+  "anet_title": "A Letter from the Time of Josiah",
+  "tuat": [
+   "T0078"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.42A",
+  "title": "Lachish 2: Thanks And Good Wishes",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "322",
+  "anet_title": "Lachish Ostracon II",
+  "tuat": [
+   "T0210"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.42B",
+  "title": "Lachish 3: Complaints And Information",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "322",
+  "anet_title": "Lachish Ostracon III",
+  "tuat": [
+   "T0211"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.42C",
+  "title": "Lachish 4: Military Reports",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "322",
+  "anet_title": "Lachish Ostracon IV",
+  "tuat": [
+   "T0212"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.42E",
+  "title": "Lachish 6: Reactions To Forwarded Correspondence",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "322",
+  "anet_title": "Lachish Ostracon VI",
+  "tuat": [
+   "T0214"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.42F",
+  "title": "Lachish 9: Requests",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "322",
+  "anet_title": "Lachish Ostracon IX",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43A",
+  "title": "Arad 1: Order For Allotment Of Supplies",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "569B",
+  "anet_title": "Three Ostraca from Arad (A)",
+  "tuat": [
+   "T0079"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.43B",
+  "title": "Arad 2: Order For Allotment Of Supplies",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1666"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.43C",
+  "title": "Arad 3: Order For Allotment Of Supplies",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43F",
+  "title": "Arad 7: Another Order For Allotment Of Supplies",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43I",
+  "title": "",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43J",
+  "title": "Arad 21: A Son'S Letter",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43K",
+  "title": "Arad 24: Military Movements",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43L",
+  "title": "Arad 40: The Edomite Problem",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.43M",
+  "title": "Arad 88: A Fragment Of A Copy Of A Royal Proclamation",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.44",
+  "title": "The Widow's Plea",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45A",
+  "title": "Talmiyānu to his Mother Tarriyelli (RS 15.008)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0180"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45AA",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45B",
+  "title": "Talmiyānu Keeps in Touch with the Queen (RS 9.479A)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1601"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45BB",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45CC",
+  "title": "The Governor to the Queen (RS 94.2479)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1613"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45D",
+  "title": "The King to the Queen-mother in the Matter of the Amurrite Princess (RS 34.124)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0181"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45DD",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45EE",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45F",
+  "title": "The King of Ugarit to the Queen-mother in the Matter of his Meeting with the Hittite Sovereign (RS 16.379)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1605"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45FF",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45H",
+  "title": "The King of Tyre to the King of Ugarit in the Matter of Storm-damaged Ships (RS 18.031)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0182"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45HH",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45I",
+  "title": "(9) THE King of Hatti to the King of Ugarit (RS 18.038)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1590"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45J",
+  "title": "Puduhepa, Queen of Hatti, to the King of Ugarit (RS 17.434+)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1589"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45KK",
+  "title": "The Governor to the Queen (RS 94.2479)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1613"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45LL",
+  "title": "Unknown to the King (RS 34.148)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45M",
+  "title": "'Ammittamru, King of Ugarit, to the King of Egypt (RIH 78.3+30)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1592"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45NN",
+  "title": "The Governor to the Queen (RS 94.2479)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1613"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45O",
+  "title": "(15) Part of a Letter Addressed to the King of Egypt (RS 16.078)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1593"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45OO",
+  "title": "The Governor to the Queen (RS 94.2479)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1613"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45P",
+  "title": "to the Hittite Emperor (RS 94.5015)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45Q",
+  "title": "The King to Hayya'il Regarding an Allotment of Logs (RS 16.264)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1612"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.45S",
+  "title": "The Queen to Yarmîhaddu (RS 96.2039)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45T",
+  "title": "The Queen to Yarmîhaddu (RS 96.2039)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.45X",
+  "title": "Message of 'Iriritaruma to the Queen (RS 16.402)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.46",
+  "title": "The Passover Letter",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "491",
+  "anet_title": "“The Passover Papyrus”",
+  "tuat": [
+   "T0080"
+  ],
+  "aot2": [
+   {
+    "from": 453,
+    "to": 453,
+    "title": "Der Osterbrief Darius II. (419)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "3.47",
+  "title": "Report of Conflict and Request for Assistance",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.48",
+  "title": "Recommendation to Aid Two Benefactors",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.50",
+  "title": "Petition for Reconstruction of Temple(?) (Draft)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.51",
+  "title": "Request for Letter of Recommendation (First Draft)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "491-492",
+  "anet_title": "Petition fro Authorization to Rebuild the Temple of Yaho",
+  "tuat": [
+   "T0081",
+   "T0082"
+  ],
+  "aot2": [
+   {
+    "from": 450,
+    "to": 452,
+    "title": "Gesuch der jüdischen Gemeinde von Elephantine an den Statthalter Bagôhî in Jerusalem (408)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "3.52",
+  "title": "Recommendation for Reconstruction of Temple",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "492",
+  "anet_title": "Advice of the Governors of Juda and Samaria to the Jews of Elephantine",
+  "tuat": [
+   "T0083"
+  ],
+  "aot2": [
+   {
+    "from": 452,
+    "to": 452,
+    "title": "Die Antwort Bagôhîs und Delajas",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "3.53",
+  "title": "Offer of Payment for Reconstruction of Temple (Draft)",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "492",
+  "anet_title": "Petition by Elephantine Jews, Perhaps to Arsames",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.54",
+  "title": "Appeal of Adon King of Ekron to Pharaoh",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.55",
+  "title": "Cebel Ires Dagi",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.56",
+  "title": "A Barley Loan from Assur",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.57",
+  "title": "A Loan of Silver from Assur",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.58",
+  "title": "A Barley Loan from Guzāna",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.59",
+  "title": "Grant of a Built Wall",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.60",
+  "title": "Withdrawal from Land",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1064"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.61",
+  "title": "Bequest of House to Daughter",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1064"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.62",
+  "title": "Grant of Usufruct to Son-in-law",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1064"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.63",
+  "title": "Document of Wifehood",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0085"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.66",
+  "title": "Withdrawal from Goods",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.70",
+  "title": "Withdrawal from Hyr'",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.74",
+  "title": "Testamentary Manumission",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1066"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.76",
+  "title": "Document of Wifehood",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.77",
+  "title": "Adoption",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1067"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.80",
+  "title": "Sale of Apartment to Son-in-law",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.84",
+  "title": "Hesbân Ostracon A1",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.85",
+  "title": "Hesbân Ostracon A2",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.86",
+  "title": "Ophel ostracon",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.87A",
+  "title": "Instructions Regarding Children and Inquiry Regarding Passover",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87B",
+  "title": "Instructions to Shear Ewe",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87C",
+  "title": "Offer to Sew a Garment",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "491",
+  "anet_title": "Letter from One Jew to Another of Superior Station",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.87D",
+  "title": "Instructions Regarding Silver for Marzeah",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87E",
+  "title": "Greetings from a Pagan to a Jew",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "491",
+  "anet_title": "Greeting from a Pagan to a Jew",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87F",
+  "title": "Instructions to Aid Shepherd",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.87G",
+  "title": "Instructions Regarding Legumes and Barley, etc.",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87H",
+  "title": "Request for Salt",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.87I",
+  "title": "Letter Regarding Gift, Handmaiden, Allotment, and Pots",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.87J",
+  "title": "Instructions Regarding Tunic",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1670"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.87K",
+  "title": "Notice of Dispatch of Wood",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.88",
+  "title": "An Aramaic Dream Report from Elephantine",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.89",
+  "title": "The Bukān Inscription",
+  "language": "West Semitic",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1229"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.92A",
+  "title": "Letter of Abdi-heba of Jerusalem (EA 286)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "487-488",
+  "anet_title": "[The Amarna Letters] EA, No. 286",
+  "tuat": [
+   "T0189"
+  ],
+  "aot2": [
+   {
+    "from": 374,
+    "to": 374,
+    "title": "Briefe des Puti(?)ḫepa von Jerusalem an den König (EA 286)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "3.92B",
+  "title": "Letter of Abdi-heba of Jerusalem (EA 289)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "489",
+  "anet_title": "[The Amarna Letters] EA, No. 289",
+  "tuat": [
+   "T0190"
+  ],
+  "aot2": [
+   {
+    "from": 377,
+    "to": 377,
+    "title": "Briefe des Puti(?)ḫepa von Jerusalem an den König (EA 289)",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "3.92C",
+  "title": "Letter of the Ruler of Gazru (EA 292)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "489-490",
+  "anet_title": "[The Amarna Letters] EA, No. 292",
+  "tuat": [
+   "T0191"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.92D",
+  "title": "Letter of Tušratta, King of Mitanni (EA 17)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0192"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.92E",
+  "title": "Letter of Rib-Haddi of Byblos (Gubla) (EA 362)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.92F",
+  "title": "Letter of Lab'ayu of Shechem (EA 253)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.92G",
+  "title": "Letter of Lab'ayu of Shechem (EA 254)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "486",
+  "anet_title": "[The Amarna Letters] EA, No. 254",
+  "tuat": [
+   "T1537"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.93",
+  "title": "A Letter to Zalaia",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0188"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.94",
+  "title": "The Letter of Takuhlina",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.95",
+  "title": "The Murder of Sennacherib",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.96",
+  "title": "A Letter Reporting Matters in Kalah (Kalhu)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.97",
+  "title": "A Letter Concerning the Grain Tax of the Samarians",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1456"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.98",
+  "title": "A Report on Work on Dūr-Šarrukin",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.99B",
+  "title": "Sale of a Town (AT 52)",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0045"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.101A",
+  "title": "Palace Receipt For The Return Of A Marriage Gift (At 17)",
+  "language": "",
+  "genre": "",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.106",
+  "title": "Land Sale",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0990"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "3.111",
+  "title": "Sale of Three Slaves",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.113",
+  "title": "A Slave Redemption",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.115",
+  "title": "Land Sale",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.116",
+  "title": "A Debt Note",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.118",
+  "title": "Land Sale",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.119",
+  "title": "The Slandered Bride",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.120",
+  "title": "A Lawsuit from Hazor",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.121",
+  "title": "The Goring Ox at Nuzi",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.122",
+  "title": "A Court Order from Samaria",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.123",
+  "title": "A Neo-Babylonian Dialogue Document",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.127",
+  "title": "An Assyrian Wine List",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.128",
+  "title": "An Assyrian Horse List",
+  "language": "Akkadian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.130",
+  "title": "A Letter from an Angry Housewife",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.133A",
+  "title": "Slave Sale",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.134A",
+  "title": "The Manumission of Umanigar",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.138",
+  "title": "A Model Contract",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.139",
+  "title": "A Shipping Contract",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.140",
+  "title": "A Trial for Adultery",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.142",
+  "title": "A Functional Courtcase",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.143",
+  "title": "The Death of Shulgi",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.144",
+  "title": "Calendar Text",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.145",
+  "title": "Weights and Measures",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "3.146",
+  "title": "The Dispute Between a Man and His Ba",
+  "language": "Sumerian",
+  "genre": "Archival Documents",
+  "volume": 3,
+  "anet_pages": "405-407",
+  "anet_title": "A Dispute Over Suicide",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 25,
+    "to": 28,
+    "title": "Das Gedicht vom Lebensmüden",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "4.1",
+  "title": "The Triple Topographical List of Thutmose III",
+  "language": "Egyptian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.6B",
+  "title": "The Song of the God LAMMA",
+  "language": "Anatolian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T2785"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.6C",
+  "title": "The Song of Silver",
+  "language": "Anatolian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0742"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.6D",
+  "title": "The Song of Hedammu",
+  "language": "Anatolian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0737"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.6E",
+  "title": "The Song of Ullikummi (CTH 345)",
+  "language": "Anatolian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0736"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.31F",
+  "title": "Conviction of Oxherd on Account of Ox That Gored Its Fellow Ox (JEN IV 341)",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.32A",
+  "title": "Nineveh Ritual Tablet",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.34",
+  "title": "Treaty of ASSur-Nerari V with Mati ’-ilu, King of Arpad",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0017"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.36",
+  "title": "Esarhaddon’s Succession Treaty",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0019"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.41",
+  "title": "Asgurbanipal’s Rassam Prism (A)",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0162",
+   "T1169"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.42",
+  "title": "The Letter to the God A8Sur Recounting Sargon’s Eighth Campaign (714BcE)",
+  "language": "Akkadian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.51",
+  "title": "Epic of Zimri-Lim (A. 3152+M.5665+)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.52",
+  "title": "Oath for an Official During the Reign of Zimri-Lim (M.6060)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.53",
+  "title": "Update from the Court of Yarim-Lim of Aleppo (A.2988+)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1340"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.54",
+  "title": "Request for Permission to Raid the Flocks of Ishme-Dagan (F'M 8.43)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.56",
+  "title": "Advice for the King on International Politics and the Mobile Pastoralists (A.1098)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.58",
+  "title": "Request for Zimri-Lim to Reciprocate Support (ARM 28.77)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.60",
+  "title": "Counsel for Zimri-Lim About Preparations for Campaign (FM 2.116)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.62",
+  "title": "Important Information About Bunu-Eshtar Relayed to the Palace (A.1215)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.66",
+  "title": "Account of Prophetic Responses to The Conflict with Eshnunna (ARM 26.199)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.67",
+  "title": "Report on the Upper Jezirah in the Aftermath of the War with Eshnunna (ARM 2.130)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.71",
+  "title": "Account of Unrest at Talhayum (M.6009)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.72",
+  "title": "Advice for Zimri-Lim on How to Respond to Atamrum (A.2730)",
+  "language": "",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.73",
+  "title": "Reply to Zimri-Lim’s Concerns About the War with Elam (A.3080)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.74",
+  "title": "Report to Zimri-Lim on Reactions to the War with Elam (M.13014)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.79A",
+  "title": "Taanach Tablet 1",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1567"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.79B",
+  "title": "Taanach Tablet 2",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1568"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.79C",
+  "title": "Taanach Tablet 5",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1570"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.79D",
+  "title": "Taanach Tablet 6",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1569"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.80",
+  "title": "Pharaoh to Kadashman-Enlil (EA 1)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.81",
+  "title": "Rib-Adda to the Pharaoh of Egypt (Amenhotep IIT) (EA 74)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1548"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.83",
+  "title": "‘Threatening Letter from the Pharaoh to Aziru (EA 162)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T1563"
+  ],
+  "aot2": []
+ },
+ {
+  "cos": "4.84",
+  "title": "(Ea 185)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": []
+ },
+ {
+  "cos": "4.86",
+  "title": "Tell El-Hesi Letter (EA 333)",
+  "language": "Mari",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [],
+  "aot2": [
+   {
+    "from": 370,
+    "to": 370,
+    "title": "Ein Brief aus Tell el-Ḫasi",
+    "excerpt": false
+   }
+  ]
+ },
+ {
+  "cos": "4.91",
+  "title": "Enki and the World Order",
+  "language": "Sumerian",
+  "genre": "",
+  "volume": 4,
+  "anet_pages": "",
+  "anet_title": "",
+  "tuat": [
+   "T0695"
+  ],
+  "aot2": []
+ }
+]
