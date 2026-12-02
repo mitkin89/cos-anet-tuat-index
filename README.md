@@ -2,6 +2,8 @@
 
 **English** · [Deutsch](README.de.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24748776.svg)](https://doi.org/10.5281/zenodo.24748776)
+
 This repository is a reference index. For each verse of the Hebrew Bible it lists the ancient Near Eastern texts that the standard collections connect with it, and for each of those texts it gives the volume and page where a translation can be found:
 
 | Collection | Content of this index |
@@ -50,7 +52,7 @@ The index is a working tool, not a critical edition. Corrections are welcome as 
 
 Please cite the release you use (see `CITATION.cff`), e.g.:
 
-> Itkin, Igor Mendel: Ancient Near Eastern parallels to the Bible – reference index to COS, TUAT, ANET and AOT². Version 1.0.0, 2026. https://github.com/mitkin89/cos-anet-tuat-index
+> Itkin, Igor Mendel: Ancient Near Eastern parallels to the Bible – reference index to COS, TUAT, ANET and AOT². Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24748776
 
 ## License
 

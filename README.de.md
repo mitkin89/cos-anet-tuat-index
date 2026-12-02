@@ -2,6 +2,8 @@
 
 [English](README.md) · **Deutsch**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24748776.svg)](https://doi.org/10.5281/zenodo.24748776)
+
 Dieses Repository ist ein Verweisindex. Zu jedem Vers der hebräischen Bibel nennt es die altorientalischen Texte, die die großen Textsammlungen damit verbinden, und zu jedem dieser Texte Band und Seite, wo eine Übersetzung steht:
 
 | Sammlung | Inhalt dieses Index |
@@ -50,7 +52,7 @@ Der Index ist ein Arbeitsmittel, keine kritische Edition. Korrekturen gern als I
 
 Bitte die verwendete Version zitieren (siehe `CITATION.cff`), z. B.:
 
-> Itkin, Igor Mendel: Altorientalische Parallelen zur Bibel – Verweisindex zu COS, TUAT, ANET und AOT². Version 1.0.0, 2026. https://github.com/mitkin89/cos-anet-tuat-index
+> Itkin, Igor Mendel: Altorientalische Parallelen zur Bibel – Verweisindex zu COS, TUAT, ANET und AOT². Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24748776
 
 ## Lizenz
 
