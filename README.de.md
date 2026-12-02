@@ -41,10 +41,11 @@ Der Index entstand für die freie Desktop-Bibliothek [Safran](https://github.com
 
 ## Vorgehen
 
-- Die Randverweise von COS I–IV wurden aus Scans der Bände gelesen (mit Claude, Anthropic, 2026) und mit dem Registerband abgeglichen. Aufgenommen sind nur die Verweise am Rand; Verse, die nur in Fußnoten oder im Register stehen, fehlen.
-- Die Stichwörter wurden für diesen Index auf Deutsch geschrieben und ins Englische übersetzt.
-- Der TUAT-Katalog stammt aus den Inhaltsverzeichnissen und Textüberschriften der Bände; die Zuordnung COS–TUAT erfolgte über Text-, Editions- und Museumsnummern und wurde in unsicheren Fällen von Hand geprüft.
-- Die ANET-Seiten stammen aus einer COS–ANET-Konkordanz.
+- Die Randverweise von COS I–IV (Bibelstelle, Dokument, Seite, Randbuchstabe, Spalte und Stellenmarke) wurden aus den Bänden gelesen (mit Claude, Anthropic, 2026) und am Seitenbild geprüft. Aufgenommen sind nur die Verweise am Rand; Verse, die nur in Fußnoten oder im Register stehen, fehlen. Die Stellen stehen so, wie COS sie angibt (überwiegend hebräische Verszählung).
+- Stichwort und Art des Bezugs sind eigene Kurzbeschreibungen, auf Deutsch geschrieben und ins Englische übersetzt.
+- Die ANET-Seiten (Pritchard, 3. Aufl.) stammen aus der COS–ANET-Konkordanz von biblicalia (bombaxo.com).
+- Der TUAT-Katalog (Band bzw. Lieferung, Seite, Nummer, Titel, Übersetzer, Editionsnummern) wurde aus den Inhaltsverzeichnissen und Textköpfen der Bände gelesen. Die Zuordnung zu den COS-Dokumenten (gleicher Text) ist eigene Arbeit. Die Bibelstellen, die TUAT selbst nennt, stammen aus Einleitungen und Anmerkungen; für TUAT.NF 1–2 sind sie mit dem Bibelstellenregister abgeglichen.
+- Links zu freien Editionen: CTH-Nummern zu hethiter.net; sumerische Literatur zum ETCSL (eigene Zuordnung nach Titel); neuassyrische Königsinschriften und Staatsverträge zu ORACC (RINAP, RIAo, SAA 2); Museumsnummern, Amarna- und Mari-Briefe zur Tafelseite im CDLI (über den freien CDLI-Katalog); griechische Papyri zu papyri.info; achämenidische Königsinschriften zu Livius.org. AOT²-Seiten: eigene Zuordnung nach Inhaltsverzeichnis und Textangaben (Digitalisat bei archive.org, gtu_32400005669209_1).
 
 Der Index ist ein Arbeitsmittel, keine kritische Edition. Korrekturen gern als Issue oder Pull Request.
 

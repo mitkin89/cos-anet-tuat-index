@@ -41,10 +41,11 @@ The index was prepared for the free desktop library [Safran](https://github.com/
 
 ## Method
 
-- The margin references of COS I–IV were read from scans of the volumes (with Claude, Anthropic, 2026) and checked against the index volume. Only references printed in the margin are included; verses that appear only in footnotes or in the register are left out.
-- The keywords were written for this index in German and translated into English.
-- The TUAT catalogue was taken from the tables of contents and the text headings of the volumes; the links from COS to TUAT were made by text, edition and museum numbers and checked by hand where uncertain.
-- The ANET pages come from a COS–ANET concordance.
+- The margin references of COS I–IV (biblical reference, document, page, margin letter, column and line marker) were read from the volumes (with Claude, Anthropic, 2026) and checked against the page images. Only references printed in the margin are included; verses that appear only in footnotes or in the register are left out. References are given as COS gives them (mostly Hebrew verse numbering).
+- The keywords and the kind of relation were written for this index in German and translated into English.
+- The ANET pages (Pritchard, 3rd ed.) come from the COS–ANET concordance by biblicalia (bombaxo.com).
+- The TUAT catalogue (volume or fascicle, page, number, title, translator, edition numbers) was read from the tables of contents and text headers of the volumes. The mapping to the COS documents (same text) is our own. The Bible passages that TUAT itself cites come from its introductions and notes; for TUAT.NF 1–2 they were checked against the index of biblical passages.
+- Links to free editions: CTH numbers to hethiter.net; Sumerian literature to ETCSL (our own mapping by title); Neo-Assyrian royal inscriptions and state treaties to ORACC (RINAP, RIAo, SAA 2); museum numbers, Amarna and Mari letters to the tablet page in CDLI (via the open CDLI catalogue); Greek papyri to papyri.info; Achaemenid royal inscriptions to Livius.org. AOT² pages: our own mapping from its table of contents and text headers (scan at archive.org, gtu_32400005669209_1).
 
 The index is a working tool, not a critical edition. Corrections are welcome as issues or pull requests.
 
